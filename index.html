@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#103661"><link rel="apple-touch-icon" href="./icon-192.png"><title>超级雪山农场 V8.1 · TUBE TREK</title>
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#103661"><link rel="apple-touch-icon" href="./icon-192.png"><title>超级雪山农场 V8.2 · TUBE TREK</title>
 <style>*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 [hidden],main.demo button,main.demo #chain,main.demo #badge,main.demo #hud,main.demo #speed,main.demo #place,main.demo #fork{display:none!important}
 body{margin:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 22%,#245575,#0a2139 68%);height:100dvh;overflow:hidden;font:700 16px/1.3 "Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:white}
@@ -412,7 +412,13 @@ main[data-view=home] footer{bottom:calc(21.5cqw + var(--extra81)*.12)}
  main[data-view=play]:not(.film81){overflow:visible}
  main[data-view=play]:not(.film81) canvas,main[data-view=play]:not(.film81) #control71{left:50%;right:auto;translate:-50% 0;width:calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right))}
 }
-</style><main><div id="boot80"><svg width="38%" viewBox="0 0 140 58"><path fill="#6eb6ed" d="M2 58 36 16 49 31 74 0 96 27 110 16 138 58Z"/><path fill="white" d="m23 33 13-17 13 15-11-4-5 6-2-5zm28-5L74 0l24 30-21-11-8 8-3-9zm47 0 12-12 14 21-15-11-3 6z"/></svg><strong>TUBE<br><span>TREK</span></strong><i></i><small>雪场准备中　·　8.1</small></div><div id="perf69" hidden></div><canvas width="720" height="1280"></canvas><style>
+#closet{display:flex;align-items:center;justify-content:flex-start;gap:1.48cqw;padding:0 1.5cqw 0 .66cqw;overflow:hidden}
+#closet[hidden]{display:none}
+#closet .medal82{flex:none;width:9.85cqw;height:9.85cqw;border-radius:50%;overflow:hidden;background:linear-gradient(155deg,#c1efff,#57bbec 52%,#2063a7);box-shadow:0 0 0 .26cqw #96dcff,0 .34cqw .7cqw #001432;position:relative}
+#closet .medal82 .face{display:block;width:100%;height:100%;position:absolute;inset:0}
+#closet span{flex:1;min-width:0;white-space:nowrap;line-height:1.12;font-variant-numeric:tabular-nums;gap:.76cqw}
+#closet em{width:100%;height:1.35cqw;box-shadow:inset 0 .16cqw .28cqw #001630}
+</style><main><div id="boot80"><svg width="38%" viewBox="0 0 140 58"><path fill="#6eb6ed" d="M2 58 36 16 49 31 74 0 96 27 110 16 138 58Z"/><path fill="white" d="m23 33 13-17 13 15-11-4-5 6-2-5zm28-5L74 0l24 30-21-11-8 8-3-9zm47 0 12-12 14 21-15-11-3 6z"/></svg><strong>TUBE<br><span>TREK</span></strong><i></i><small>雪场准备中　·　8.2</small></div><div id="perf69" hidden></div><canvas width="720" height="1280"></canvas><style>
 #tools71{display:flex;gap:1.6cqw;margin-top:2.6cqw;pointer-events:auto}
 #tools71 button,#tune71{min-height:9.5cqw;padding:0 3cqw;font-size:3.55cqw;border-radius:5cqw;background:linear-gradient(#1e5684f0,#0b2e54f0);border:.4cqw solid #b9ebffb8}
 #tools71 .ic{color:#76ffe9;width:4.3cqw;height:4.3cqw}
@@ -510,7 +516,7 @@ main[data-view=play] #hand68{bottom:27%}
 <select id="list" aria-label="新增物体列表"></select><p>编辑选定路线上的新增物体，改动保存在本浏览器。</p>
 <div><button id="manual">从头试玩</button></div></div></div><div id="lens" hidden class="sheet"><h3>无界面录制</h3><div>取景<select id="vista" aria-label="快速取景"><option value="">载入场景与天气…</option></select></div><div>天气<select id="wx"><option value="-1">跟随设置</option><option value="0">晴日</option><option value="1">落日</option><option value="2">月夜</option><option value="3">圣诞雪夜</option><option value="4">暴风雪</option><option value="5">极光</option><option value="6">玫瑰晨雾</option><option value="7">蓝调暮雪</option><option value="8">极光风暴</option><option value="9">金色冰雾</option><option value="10">薄荷初雪</option><option value="11">紫藤暮光</option><option value="12">日出云海</option><option value="13">深海极夜</option><option value="14">琥珀晚霞</option></select></div><div class="labels"><span>起点</span><span>视距</span></div><div><input type="number" min="0" max="1490" id="startAt" aria-label="起点米数" value="0"><span>米</span><select id="camset" aria-label="视距"><option value="0">标准追尾</option><option value="-.85">近景跟随</option><option value="1.25">广角远景</option></select></div>
 <div class="labels"><span>滑行速度</span><span>时长</span></div><div><select id="pace" aria-label="速度"><option value="1">正常速度</option><option value=".75">0.75 倍慢放</option><option value="1.25">1.25 倍速</option></select><select id="length" aria-label="录制长度"><option value="6">6 秒</option><option value="10">10 秒</option><option selected value="15">15 秒</option><option value="30">30 秒</option><option value="0">至终点</option></select></div>
-<div>输出<select id="pixels"><option value="720">720 × 1280</option><option value="1080">1080 × 1920</option></select><select id="batch"><option value="1">单镜头</option><option value="3">三机位连录</option></select></div><div>失误时间<input id="dropAt" type=number min=0 max=90 value=0> 秒</div><div>走线<input id="cues" maxlength=160 placeholder="2:-2, 4:3, 6:0"></div><p>按成片秒数指定横移目标，左 −3 到右 3，每次接管 1 秒。失误设为 0 关闭。连录依次使用三个视距，轻点结束整组。</p><div><button id="preview">镜头预览</button><button id="film">开始录制</button></div><p>轻点画面提前结束。WebM · 30 fps，音效跟随静音开关。</p></div><div id="clips"></div><p id="notice"></p><a hidden id="clip">保存录制视频</a></article><article id="wardrobe" hidden><strong>滑手衣橱</strong><button id="collection">收藏室</button><div id="xp"></div><div id="looks"></div><button id="back">返回雪场</button></article><article id="guide" hidden><h2>滑行指南</h2><p><b>左右转向</b>右手滑按方向盘，可斜向加速。向下刹车，停稳持续按住 0.6 秒倒退。左手轻点闪电释放氮气。</p><p><b>跳跃与连击</b>对准黄色跳板自动翻滚，落地前稳住方向就能加速。落地后 3.25 秒内再次起跳可连击。</p><p><b>看清障碍</b>木栏、冰墙、雪人和木箱都能撞碎。避开草垛、拖拉机和雪球，保住三颗心。</p><p><b>无界面演示</b>轻点画面可退出演示。打开导演台可编辑路线和录制视频。</p><button id="got">知道了</button><small>Tube Trek　·　V8.1</small></article><article id="hub" hidden></article><section><button id="purse" hidden></button><button id="bonus" hidden>测试 · 金币翻倍</button><button id="loot67" hidden></button><button id="rewardBtn" hidden></button><div id="rail69"></div><div id="dock"></div><button id="prefs" aria-label="设置">⚙</button><button id="help" aria-label="滑行指南">?</button><button id="studioBtn">导演台</button><button id="closet">装扮</button><button id="nextLevel" hidden>下一关</button><button id="exit" hidden>返回首页</button><div id="brand"><svg id="wordmark" viewBox="0 0 360 224" role="img" aria-label="Tube Trek">
+<div>输出<select id="pixels"><option value="720">720 × 1280</option><option value="1080">1080 × 1920</option></select><select id="batch"><option value="1">单镜头</option><option value="3">三机位连录</option></select></div><div>失误时间<input id="dropAt" type=number min=0 max=90 value=0> 秒</div><div>走线<input id="cues" maxlength=160 placeholder="2:-2, 4:3, 6:0"></div><p>按成片秒数指定横移目标，左 −3 到右 3，每次接管 1 秒。失误设为 0 关闭。连录依次使用三个视距，轻点结束整组。</p><div><button id="preview">镜头预览</button><button id="film">开始录制</button></div><p>轻点画面提前结束。WebM · 30 fps，音效跟随静音开关。</p></div><div id="clips"></div><p id="notice"></p><a hidden id="clip">保存录制视频</a></article><article id="wardrobe" hidden><strong>滑手衣橱</strong><button id="collection">收藏室</button><div id="xp"></div><div id="looks"></div><button id="back">返回雪场</button></article><article id="guide" hidden><h2>滑行指南</h2><p><b>左右转向</b>右手滑按方向盘，可斜向加速。向下刹车，停稳持续按住 0.6 秒倒退。左手轻点闪电释放氮气。</p><p><b>跳跃与连击</b>对准黄色跳板自动翻滚，落地前稳住方向就能加速。落地后 3.25 秒内再次起跳可连击。</p><p><b>看清障碍</b>木栏、冰墙、雪人和木箱都能撞碎。避开草垛、拖拉机和雪球，保住三颗心。</p><p><b>无界面演示</b>轻点画面可退出演示。打开导演台可编辑路线和录制视频。</p><button id="got">知道了</button><small>Tube Trek　·　V8.2</small></article><article id="hub" hidden></article><section><button id="purse" hidden></button><button id="bonus" hidden>测试 · 金币翻倍</button><button id="loot67" hidden></button><button id="rewardBtn" hidden></button><div id="rail69"></div><div id="dock"></div><button id="prefs" aria-label="设置">⚙</button><button id="help" aria-label="滑行指南">?</button><button id="studioBtn">导演台</button><button id="closet">装扮</button><button id="nextLevel" hidden>下一关</button><button id="exit" hidden>返回首页</button><div id="brand"><svg id="wordmark" viewBox="0 0 360 224" role="img" aria-label="Tube Trek">
 <defs>
 <linearGradient id="frost" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#fff"/><stop offset=".54" stop-color="#d0f3ff"/><stop offset="1" stop-color="#8cdfff"/></linearGradient>
 <linearGradient id="sunny" x2="0" y2="1"><stop stop-color="#fff99c"/><stop offset=".48" stop-color="#ffdd34"/><stop offset=".51" stop-color="#ffc31d"/><stop offset="1" stop-color="#ff9517"/></linearGradient>
@@ -1625,12 +1631,26 @@ const friction={
 };
 const dampTo=(a,b,h,dt)=>a+(b-a)*(-Math.expm1(-h*dt));
 let carve,skid,torso,nod,loadG,strike,boom,zoomEase,shiver,flyBy,camGrade,camTurn,cabin,celebrate;
+const feel82={};
 function clearRide(){
+ Object.assign(feel82,{grade:slope(z),free:0,lean:0,slip:0,look:0,land:0,press:0,pressV:0,side:0,sideV:0,impact:0,extra:0,link:0,aim:0})
   carve=skid=torso=nod=loadG=strike=shiver=flyBy=cabin=celebrate=0;
   spring=damper=bank=focus=rattle=0;boom=5.4;zoomEase=1.46;
   camGrade=slope(z);camTurn=curve(z);drag=null;keys={}
 }
-function ride(dt){
+function ride(dt){ 
+ const f=feel82,fast=smooth((speed-12)/19),sport=cfg.motion&&!cfg.calm82;
+ f.grade=dampTo(f.grade,slope(z),9,dt);
+ f.free=dampTo(f.free,jump?0:smooth((-loadG-.12)/.48)*fast,14,dt);
+ f.lean=dampTo(f.lean,jump?0:clamp(d72.load*.74+skid*.35,-1,1),9,dt);
+ f.look=dampTo(f.look,clamp((heading67(z+10+fast*9,road67.amount)-heading67(z+1,road67.amount))*1.4,-.68,.68),5.5,dt);
+ let reach82=jump?clamp(speed*(vy+Math.sqrt(vy*vy+39.6*jump))/19.8,4,24):8;
+ f.land=dampTo(f.land,jump?clamp((height(z+reach82)-height(z))/reach82-camGrade,-.23,.23):0,6,dt);
+ f.aim=dampTo(f.aim,jump?clamp((center(z+reach82)-center(z)-curve(z)*reach82)*.12,-.66,.66):0,6,dt);
+ f.impact*=exp(-11*dt);f.link=max(0,f.link-dt);
+ f.pressV+=((loadG*.042-f.free*.026+f.impact*.12-f.press)*490-22*f.pressV)*dt;f.press=clamp(f.press+dt*f.pressV,-.075,.16);
+ f.sideV+=((f.lean*.078-f.side)*235-f.sideV*18)*dt;f.side=clamp(f.side+dt*f.sideV,-.14,.14);
+ f.extra=dampTo(f.extra,sport?fast*.37+.42*(1-smooth(sessionTime/.55))-.21*band(sessionTime,.32,.97,.28)-.12*f.free:0,8,dt);
   const mat=ground(z),speed01=smooth((speed-11)/15),air=jump>0,curveAhead=(center(z+9)-center(z-2))/11;
   let corner=clamp((curve(z+6)-curve(z-3))*1.28,-1,1);
   camTurn=dampTo(camTurn,curveAhead,10,dt);
@@ -1649,8 +1669,8 @@ function ride(dt){
   damper+=((want-spring)*119-damper*(!auto&&!shoot&&strike>.3&&impactAge<.66?14:20))*dt;spring+=damper*dt;
   rattle=air?0:mat=='wood'?sin(z*4.6)*.019:mat=='water'?sin(z*1.9)*.032:0;
   focus=dampTo(focus,air?smooth((jump+.018*vy)/3.4):0,air?7:5,dt);
-  boom=dampTo(boom,6.05+speed01*(cfg.motion?.82:.31)+focus*(cfg.motion?.93:.64)-cabin*.71+growth*.78,5,dt);
-  zoomEase=dampTo(zoomEase,1.48-(cfg.motion?.085:.026)*speed01-(cfg.motion?.107*rush+.048*focus+.038*impulse/.24:0),8,dt);
+  boom=dampTo(boom,6.05+f.extra+speed01*(sport?.82:.31)+focus*(sport?.93:.64)-cabin*.71+growth*.78,5,dt);
+  zoomEase=dampTo(zoomEase,1.48-(sport?.085:.026)*speed01-(sport?.107*rush+.048*focus+.038*impulse/.24:0),8,dt);
   shiver=max(0,shiver-dt);flyBy=max(0,flyBy-dt);
 }
 function steerStep(dt,mat,axis,air){
@@ -1682,6 +1702,11 @@ function steerStep(dt,mat,axis,air){
   if(run76.active&&!auto&&!axis&&!drag&&!air&&!ctl71.brake&&!d72.carving){desired=clamp((run76.active.u-x)*4,-3,3);k=10}
   let lastV=v;
   if(!air)v-=bowl(z)*x*dt*5.4;
+  if(!auto&&!shoot){
+   let push=!air&&speed>12&&(ctl71.steered||d72.carving)&&!hit?d72.load*smooth((speed-12)/16)*(1+slide*.46):0;
+   feel82.slip=dampTo(feel82.slip,push,counter?13:6,dt);
+   if(!air){v-=feel82.slip*dt*(d72.carving?2.1:3.2);k*=1-.11*abs(feel82.slip)-.12*feel82.free}
+  }
   if((super74()||summit70()||challenge=='village')&&!air)v-=clamp(turn67*speed*speed*.044,-8,8)*dt;
   if(!auto&&!shoot&&!air&&(ctl71.steered||d72.carving))v-=dt*d72.load*(d72.carving?3.3:4.1+slide*2);
   v=dampTo(v,desired,k,dt);
@@ -1697,7 +1722,12 @@ function steerStep(dt,mat,axis,air){
 function accelerate(dt,grade,air,glide){
   if(challenge=='loop')speed+=dt*min(6,circuits*.85);
   if(air){speed+=dt*.25;return}
-  const gravity=-(auto||shoot?13.7:15.1)*grade/Math.hypot(1,grade);
+  let pitch82=auto||shoot?grade:grade*.76+.24*feel82.grade;
+  const gravity=-(auto||shoot?13.7:15.1+2.6*smooth((speed-10)/9))*pitch82/Math.hypot(1,pitch82);
+  if(!auto&&!shoot&&speed>0){
+   let coast=smooth((speed-12)/8)*(1-ctl71.throttle);
+   speed+=dt*coast*(.54*feel82.free-.66*smooth((grade+.23)/.22)-1.24*smooth(grade/.24))
+  }
   const dragForce=.49*speed+.0115*speed*speed;
   const pump=boost*1.82+smooth(power/.55)*7.72;
   speed+=dt*(9.68+gravity-dragForce+pump+(glide?2.3:0)-abs(v)*(glide?.036:.093)-.32*abs(skid));
@@ -1834,7 +1864,7 @@ function revive(free68=false,recover81=false){run76.active=null;splash73=null;ct
 secretCount=save.secretCount;clearedTraps=save.clearedTraps;warpLife=0;resetTrick();bestChain=save.bestChain;perfects=save.perfects;revives++;z=save.p;boosts=save.boosts;count=save.count;broken=save.broken;leaps=save.leaps;choices=[...save.choices];objects.forEach((o,i)=>o.used=save.used[i]);particles=[];shards=[];trail=[];hearts=3;protection=1.8;speed=14;tilt=slope(z);x=v=cam=roll=flight=spin=fall=bounce=boost=hit=jump=vy=airTime=0;clearRide();if(!free68){timer+=3;if(racing)for(let t=0;t<360;t++)ai(1/120)}accum=0;msg(free68?"已复活 · 无罚时":'已复活　+3 秒')}
 function state(s){if(s=='pause')keep81();if(level&&!auto&&!shoot&&!racing&&!challenge&&(s=='fail'||s=='finish'))forget81();clear79();$('#perf69').hidden=true;input69=0;release71();deck71.hidden=s!='play'||auto||shoot;if(s=='pause'){drag=null;keys={}}if(s=='finish')celebrate=0;
 $('#bonus').hidden=!(s=='finish'&&cfg.lab);if(s=='finish'){track('level_complete',count);rewarded=false;if(tutorial){profile.snow68.intro=1;profile.first=true;profile.tubes=[...new Set([...profile.tubes,1])];commit()}}if(s=='fail')track('level_fail',failText);
-if(s=='finish'&&level)scoreLevel();$('#dock').hidden=s!='home';$('#nextLevel').hidden=!(s=='finish'&&level&&level<200);$('main').classList.toggle('campaign',!!level);if(s=='home'){dock();sel=unlocked();chapter=floor((sel-1)/10)}$('#purse').hidden=s!='home';$('#purse').innerHTML=money();$('#rewardBtn').hidden=s!='finish';mode=s;$('#prefs').hidden=s!='home';$('main').dataset.view=s;dirty81=true;$('#help').hidden=s!='home';$('#studioBtn').hidden=s!='home';$('#closet').hidden=s!='home';$('#closet').innerHTML=portrait64(profile.animal||0,true)+'<span>Lv.'+(1+floor(xp/120))+'<em><i style="width:'+xp%120/1.2+'%"></i></em></span>';$('#race').hidden=s!='home';menu.hidden=s=='play';pause.hidden=s!='play'||auto;$('#exit').hidden=s=='home';$('#brand').hidden=s!='home';$('#result').hidden=s=='home';$('#map').hidden=s!='home';$('#retry').hidden=s=='home'||s=='finish';$('#demo').hidden=!$('#retry').hidden;drag=null;keys={};$('main').classList.toggle('demo',auto&&s=='play');
+if(s=='finish'&&level)scoreLevel();$('#dock').hidden=s!='home';$('#nextLevel').hidden=!(s=='finish'&&level&&level<200);$('main').classList.toggle('campaign',!!level);if(s=='home'){dock();sel=unlocked();chapter=floor((sel-1)/10)}$('#purse').hidden=s!='home';$('#purse').innerHTML=money();$('#rewardBtn').hidden=s!='finish';mode=s;$('#prefs').hidden=s!='home';$('main').dataset.view=s;dirty81=true;$('#help').hidden=s!='home';$('#studioBtn').hidden=s!='home';$('#closet').hidden=s!='home';$('#closet').innerHTML='<div class="medal82">'+portrait64(profile.animal||0,true)+'</div><span>Lv.'+(1+floor(xp/120))+'<em><i style="width:'+xp%120/1.2+'%"></i></em></span>';$('#race').hidden=s!='home';menu.hidden=s=='play';pause.hidden=s!='play'||auto;$('#exit').hidden=s=='home';$('#brand').hidden=s!='home';$('#result').hidden=s=='home';$('#map').hidden=s!='home';$('#retry').hidden=s=='home'||s=='finish';$('#demo').hidden=!$('#retry').hidden;drag=null;keys={};$('main').classList.toggle('demo',auto&&s=='play');
 let txt='',stats='<div class="row">'+[[floor(z),'米'],[count,'星星'],[timer.toFixed(1),'秒']].map(([n,l])=>'<div class="stat"><b>'+n+'</b>'+l+'</div>').join('')+'</div>';
 if(s=='pause')txt='<strong>滑行暂停</strong>'+stats+'<p>'+areaName[biome(z)]+'　·　'+(racing?'三人竞速':'自由滑行')+'</p><p>对准黄板起跳，落地前稳住方向。<br>3.25 秒内再次起跳可连击。</p>';
 if(s=='fail')txt='<strong>'+failText+'</strong>'+stats+'<p>'+(fall?'下一次对准屋顶上的黄色跳板。':'注意避开农机、雪球和草垛。')+'</p><p>可从 <b>'+checkpoint+' 米</b> 处复活，恢复全部爱心。<br>用时将增加 3 秒。</p>';
@@ -2068,6 +2098,10 @@ function impact64(w,side=0,type=0){
  if(cool64>0)return;
  let strike75=stop75(w,type);cool64=.105+.07*w;hold64=shoot?0:strike75;
  w=min(1.32,w*(.88+.34*smooth((speed-13)/16)));
+ let mass82=building75(type)?1.32:type===14?1.18:type===13?.54:type===4?.81:1;
+ let j82=clamp(w*mass82*(.52+.65*smooth((abs(speed)-7)/21)),0,1.48);
+ feel82.impact=j82;feel82.sideV-=side*j82*2.2;feel82.pressV+=j82*1.21;
+ if(!auto&&!shoot&&type&&speed>10&&!has75(2)&&!has75(10)){speed*=1-.024*j82;v-=side*j82*.89}
  side65=side;pulse65=1;
  if(cfg.motion)for(let k=0;k<11;k++){
  let t=k*2.399;cracks65.push({age:0,u:x+side*.55,p:z+1,h:jump+.46,du:cos(t)*(4+k%4),dh:sin(t)*4+2,dp:speed*.89+sin(k)*5,c:k%3?'fff6c3':'ffad28'})
@@ -2256,7 +2290,7 @@ if(biome(z)!=biome(prev))msg(areaName[biome(z)]);let h=floorY(z,x);
 if(air){
 airTime+=dt;stuntPos=turn75(airTime/flightLen);vy-=19.8*dt;jump+=vy*dt+h0-h;
 if(jump<=.025&&!gap(z)){
-strike=clamp((speed*slope(z)-vy)/13,.45,1.38);damper-=strike*2.2;jump=vy=0;bounce=1;land73(z,x,surface,strike);touchdown();stuntPos=0;note(135,.18,48);airTime=0;if(party64())slam75()}
+strike=clamp((speed*slope(z)-vy)/13,.45,1.38);damper-=strike*(cfg.calm82?.92:2.2);feel82.pressV+=strike*3.15;feel82.sideV+=clamp(v*.11,-.7,.7);jump=vy=0;bounce=1;land73(z,x,surface,strike);touchdown();stuntPos=0;note(135,.18,48);airTime=0;if(party64())slam75()}
 }
 for(let o of objects){
 let d=o.p-z;if(d>2)break;if(d< -1.2||o.used||o.l!=lane(o.p))continue;
@@ -2643,7 +2677,7 @@ function closet67(){
 actions.pack67=k=>{filter67=+k;showPage('gear')};
 
 let gearTab=0;
-function portrait64(i,mini=false){return '<svg class="'+(mini?'face':'pal')+'" viewBox="0 0 112 112" aria-hidden="true"><image width="112" height="112" href="data:image/png;base64,'+portraits78[i]+'"/></svg>'}
+function portrait64(i,mini=false){return '<svg class="'+(mini?'face':'pal')+'" viewBox="'+(mini?'6 12 100 100':'0 0 112 112')+'" aria-hidden="true"><image width="112" height="112" href="data:image/png;base64,'+portraits78[i]+'"/></svg>'}
 pages.gear=()=>['收藏室',wallet()+'<div class="strip">'+['伙伴','滑圈','配饰'].map((t,i)=>btn('tab:'+i,t,gearTab==i?'on':'')).join('')+'</div>'+(gearTab<2?closet67():card('<h3>头饰</h3><div class="strip">'+['默认','皇冠','雪帽'].map((n,i)=>btn('wear:hat:'+i,n,profile.hat==i?'on':'')).join('')+'</div><h3>眼镜</h3><div class="strip">'+['无','墨镜','雪镜'].map((n,i)=>btn('wear:eyes:'+i,n,profile.eyes==i?'on':'')).join('')+'</div>'))+'<p>选择后在衣橱查看 3D 效果。伙伴和滑圈只改变外观。</p>'+btn('inspect','试穿预览','gold cta')];
 actions.inspect=()=>{closeHub();closet()};
 actions.wear=(k,i)=>{profile[k]=+i;commit();showPage('gear',true)};
@@ -2691,7 +2725,7 @@ reset();({count,broken,leaps,bestChain,perfects,timer,hearts,boosts}=remember);s
 let report=loadData('ttStats',{rows:[]}),rewarded=false,tutorial=false,completedTip=false,tokenRun=0;
 function track(name,detail=''){
 if(auto||practice71()||!cfg.stats)return;
-report.rows.push({version:'8.1',run:run70,name,detail:String(detail),time:Date.now(),level,meters:floor(z||0),seconds:+(timer||0).toFixed(2),mode:challenge||(racing?'race':level?'level':'free')});
+report.rows.push({version:'8.2',run:run70,name,detail:String(detail),time:Date.now(),level,meters:floor(z||0),seconds:+(timer||0).toFixed(2),mode:challenge||(racing?'race':level?'level':'free')});
 report.rows=report.rows.slice(-800);try{localStorage.ttStats=JSON.stringify(report)}catch{}}
 function downloadData(filename,data){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=u;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}
 const priorSettings=pages.settings;
@@ -2711,7 +2745,7 @@ const pre60=pages.settings;
 pages.settings=()=>{let a=pre60();a[1]=card('<h3>跟随视角</h3><div class="strip">'+[-.8,0,1].map((n,i)=>btn('lens:'+n,['贴近','标准','开阔'][i],(cfg.distance||0)==n?'on':'')).join('')+'</div>')+card('<h3>画质</h3><div class="strip">'+[0,432,720,900].map((n,i)=>btn('scale:'+n,['自动','流畅','标准','高清'][i],(cfg.quality||0)==n?'on':'')).join('')+'</div>'+flex('Language',btn('lang',lang70[1]+'　›')))+a[1]+card('<h3>本机存档</h3><div class="strip">'+btn('backup','导出进度')+btn('restore','导入进度')+'</div><p>只迁移角色、关卡、钱包和活动进度。导入前请先备份。</p>');return a};
 actions.scale=k=>{cfg.saver81=false;cfg.quality=+k;cfg.cap69=+k===432;sys79.cap=60;lock69=0;applyScale();clear79();commit();showPage('settings',true)};
 actions.lang=()=>{cfg.en=!cfg.en;commit();location.reload()};
-function snapshot(){return {format:'TubeTrek-6',version:'8.1',xp,skin,profile}}
+function snapshot(){return {format:'TubeTrek-6',version:'8.2',xp,skin,profile}}
 
 // V6.6 • continuous route, distance is never reset between destinations.
 const atlas66=[
@@ -3131,7 +3165,7 @@ function analysis70(){
  let first=Math.min(...days);return {groups,runs:seen.size,finished:done.size,activeDays:days.size,days:[1,7,30].map(n=>dayKey()<first+n?'—':days.has(first+n)?'已滑行':'无记录')}
 }
 const prior70=pages.stats;
-pages.stats=()=>{let a=prior70(),s=analysis70();a[1]=card('<h3>本机试玩　·　V8.1</h3><p>开局 '+s.runs+'　完赛 '+s.finished+'　活跃 '+s.activeDays+' 天</p><p>'+s.days.map((d,i)=>'D'+[1,7,30][i]+' '+d).join('　')+'</p><small>按最近 800 条事件里首次开局日计算，只代表本机记录。</small>')+Object.entries(s.groups).map(([k,g])=>card('<h3>'+({level:'主线',summit:'弯道杯',globe:'环球',village:'家园',free:'自由滑行',frost:'雪季'}[k]||k)+'　'+g.finishes+' / '+g.starts+' 局完赛</h3><p>精准 '+g.apex+' 次　失败 '+g.failures+' 次　平均完赛 '+(g.finishes?(g.seconds/g.finishes).toFixed(1)+' s':'—')+'</p>')).join('')+a[1];return a};
+pages.stats=()=>{let a=prior70(),s=analysis70();a[1]=card('<h3>本机试玩　·　V8.2</h3><p>开局 '+s.runs+'　完赛 '+s.finished+'　活跃 '+s.activeDays+' 天</p><p>'+s.days.map((d,i)=>'D'+[1,7,30][i]+' '+d).join('　')+'</p><small>按最近 800 条事件里首次开局日计算，只代表本机记录。</small>')+Object.entries(s.groups).map(([k,g])=>card('<h3>'+({level:'主线',summit:'弯道杯',globe:'环球',village:'家园',free:'自由滑行',frost:'雪季'}[k]||k)+'　'+g.finishes+' / '+g.starts+' 局完赛</h3><p>精准 '+g.apex+' 次　失败 '+g.failures+' 次　平均完赛 '+(g.finishes?(g.seconds/g.finishes).toFixed(1)+' s':'—')+'</p>')).join('')+a[1];return a};
 const settings70=pages.settings;
 pages.settings=()=>{let a=settings70();a[1]='<div class="strip">'+btn('lang','Language')+btn('vault70','存档保险箱')+btn('stats','试玩数据')+'</div><p></p>'+a[1];return a}
 
@@ -3166,7 +3200,6 @@ actions.continue81=()=>{
  startLevel(r.level);if(racing||r.save.used.length!==objects.length){msg('赛道有更新，已回到起点');return}
  save=r.save;checkpoint=save.p;timer=r.timer;revive(true,true);revives=r.revives;hearts=clamp(r.hearts,1,3);ctl71.tank=clamp(r.tank,0,100);keep81();msg('已回到检查点')
 };
-
 
 
 // Touch deck. Coordinates are normalized in the pad, separate from the scene canvas.
@@ -3293,6 +3326,7 @@ function fire71(){
  if(c.burn>0||c.wait>0)return false;
  if(c.tank<50){msg('氮气不足 · 收集星星补充');return false}
  if(c.y<-.1||keys.ArrowDown||keys.KeyS||speed<0||hit||fall){msg('松开制动，向前滑行后冲刺');return false}
+ if(d72.boost82>0&&d72.jet>0){feel82.link=.56;d72.boost82=0;d72.tip82='氮气衔接';d72.label82=.7;d72.show=max(.72,d72.show)}
  c.tap=0;c.tank-=50;c.burn=1.72;c.blasts++;c.wait=2.05;c.coast=false;
  buzz([12,24,16]);burst(14,'#53f8ff');msg('氮气冲刺');track('nitro',c.blasts);return true
 }
@@ -3458,12 +3492,13 @@ function display71(){
 apply71();
 
 const names72=['蓄力','蓝焰','金焰','紫焰','彩虹'],colors72=['d1faff','44dfff','ffd64b','c486ff','ff80ad'],d72={};
-function cancel72(){Object.assign(d72,{carving:false,t:0,tier:0,line:0,grace:0,side:0,lock:0,chain:0,jet:0,show:0,stage:0,rail:0,load:0})}
+function cancel72(){Object.assign(d72,{carving:false,t:0,tier:0,line:0,grace:0,side:0,lock:0,chain:0,jet:0,show:0,stage:0,rail:0,load:0,entry82:false,edge82:0,s82:0,last82:0,flip82:0,tip82:"",label82:0,boost82:0})}
 function fresh72(){cancel72();Object.assign(d72,{wins:0,best:0,until:-1,prev:-200,mark:-1})}
 function grip72(){return friction[ground(z)][2]}
 function color72(i){return i==4?colors72[1+floor(timer*14)%4]:colors72[i]}
 function corner72(dt,air){
  let d=d72,c=ctl71,curve=heading67(z+12,road67.amount)-heading67(z-6,road67.amount);
+ d.label82=max(0,d.label82-dt);d.boost82=max(0,d.boost82-dt);
  d.jet=max(0,d.jet-dt);d.show=max(0,d.show-dt);d.rail=max(0,d.rail-dt);
  let dir=Math.sign(curve),input=c.axis||clamp(((drag?.target??x)-x)*1.4,-1,1);
  if(!c.axis&&drag&&drag.target*dir>1.25)input=dir*.72;
@@ -3471,11 +3506,22 @@ function corner72(dt,air){
  d.load=dampTo(d.load,air?0:load,8,dt);
  if(hit||fall||speed<0){cancel72();return}
  if(c.brake>.1)d.jet=d.show=d.rail=0;
- if(z>d.prev+170)d.chain=0;
+ if(z>d.prev+170)d.chain=d.s82=d.last82=0;
+ if(!air&&d.carving&&input*d.side<-.36&&d.t>.45&&d.tier)d.flip82=.25;
+ else d.flip82=max(0,d.flip82-dt);
  if(abs(curve)<.058||dir!=d.lock)d.lock=0;
  let valid=!air&&abs(curve)>.085&&dir*input>.28&&c.brake>.22&&speed>=(d.t?10.5:13)&&abs(x)<3.94&&dir!=d.lock&&z>=c.maxZ-.01;
  if(valid&&(!d.side||d.side==dir)){
-  d.side=dir;d.carving=true;d.t+=dt;d.grace=.26;
+  if(!d.t){
+    d.entry82=abs(x)<1.42&&abs(curve)<.48&&speed>=14&&abs(v)<5.3;
+    d.edge82=0;d.flip82=0;
+    if(d.entry82){d.tip82='完美入弯';d.label82=.56}
+   }
+   if(x*dir>1.94&&x*dir<2.8&&abs(v)<2.5){
+    let held82=d.edge82;d.edge82+=dt;
+    if(held82<.38&&d.edge82>=.38){d.tip82='精准贴边';d.label82=.52}
+   }
+   d.side=dir;d.carving=true;d.t+=dt;d.grace=.26;
   if(x*dir>1.15&&x*dir<2.88&&abs(v)<4.8)d.line+=dt;
   let tier=d.t>=1.99999?3:d.t>=1.19999?2:d.t>=.49999?1:0;
   if(tier>=2&&d.chain&&d.line>=.65&&z-d.prev>18)tier=4;
@@ -3487,10 +3533,15 @@ function corner72(dt,air){
  if(!air&&d.grace>0&&c.brake>.22&&(abs(input)<.28||abs(curve)<=.085)&&abs(x)<3.94)return;
  let rank=d.tier,perfect=rank>=2&&d.line>=.65&&z-d.prev>18;
  if(rank&&!air&&abs(x)<3.94&&speed>=10&&c.brake<=.22){
-  d.stage=rank;d.lock=d.side;d.wins++;d.best=max(d.best,rank);
+  let reverse=d.last82===-d.side&&z>d.prev+18&&z<d.prev+170;
+   d.s82=reverse?d.s82+1:0;d.last82=d.side;
+   let bonus=(d.entry82?1:0)+(d.edge82>=.38?1:0)+(d.flip82?1:0)+min(2,d.s82);
+   d.tip82=reverse?'连续 S 弯 ×'+(1+d.s82):d.flip82?'反打出弯':perfect?'精准出弯':'';
+   d.label82=d.tip82?.65:0;d.boost82=.48;
+   charge71(bonus);d.stage=rank;d.lock=d.side;d.wins++;d.best=max(d.best,rank);
   d.chain=perfect?d.chain+1:0;d.prev=z;d.jet=[0,.68,1.04,1.28,1.52][rank];d.show=d.jet+.3;
   charge71([0,4,10,16,25][rank]);burst(7+rank*3,'#'+color72(rank));buzz([10,24,12]);track('drift',rank)
- }else if(rank)d.chain=0;
+ }else{d.chain=d.s82=d.last82=d.label82=0;ctl71.slide*=.84;feel82.slip*=.65}
  d.t=d.side=d.line=d.tier=0;d.carving=false
 }
 function sprint72(dt,air,old72){
@@ -3502,6 +3553,7 @@ function sprint72(dt,air,old72){
  if(perfect69&&release68>0&&(c.steered||c.throttle))cap=max(30.55,cap);
  if(cap&&!air&&!rise()&&s>8){
   let rate=d.jet?5.1:c.burn?2.9:2.4;
+  if(c.burn>0&&feel82.link>0)rate+=2.3*smooth(feel82.link/.56);
   s=max(s,old72)+max(0,cap-max(s,old72))*(1-Math.exp(-dt*rate))
  }
  if(s>26.5&&s>cap)s=max(max(26.5,cap),s-dt*4);
@@ -3513,7 +3565,7 @@ function meter72(){
  if(d.carving)attrs71(pad71,'--tone','#'+colors72[rank]);
  box.hidden=!(d.carving||d.show>0)||$('#badge').hidden===false||$('#fork').hidden===false;if(box.hidden)return;
  attrs71(box,'--ink','#'+colors72[rank]);box.classList.toggle('rain72',rank===4);
- $('#rank72').textContent=(d.carving?names72[rank]+' '+d.t.toFixed(1)+'s':names72[rank]+'冲刺')+(d.chain>1?' ×'+d.chain:'');
+ $('#rank72').textContent=d.label82>0?d.tip82:(d.carving?names72[rank]+' '+d.t.toFixed(1)+'s':names72[rank]+'冲刺')+(d.chain>1?' ×'+d.chain:'');
  $('#fill72').style.width=(d.carving?(rank>=3?100:100*d.t/2):100*d.jet/[1,.68,1.04,1.28,1.52][rank])+'%'
 }
 
@@ -4640,11 +4692,11 @@ function sample69(t){
  since69=t;a.frames.length=0;adapt79(t,fps69,p)
 }
 function stats79(){
- let a=sys79;return {version:'8.1',duration:Math.floor(a.total/1000),firstFrame:ready69||0,changes:a.changes,inputP95:pct79(a.latency,.95),samples:a.samples,errors:a.events}
+ let a=sys79;return {version:'8.2',duration:Math.floor(a.total/1000),firstFrame:ready69||0,changes:a.changes,inputP95:pct79(a.latency,.95),samples:a.samples,errors:a.events}
 }
 pages.device79=()=>{
  let r=stats79(),s=r.samples.at(-1);
- return ['设备测试',hero77('DEVICE LAB   /   V8.1',s?s.fps+' FPS · '+s.w+'p':'等待滑行采样','本次累计 '+r.duration+' 秒 · 自动调整 '+r.changes+' 次')+
+ return ['设备测试',hero77('DEVICE LAB   /   V8.2',s?s.fps+' FPS · '+s.w+'p':'等待滑行采样','本次累计 '+r.duration+' 秒 · 自动调整 '+r.changes+' 次')+
  card('<h3>画质与帧率</h3><div class="strip">'+[0,432,720,900].map((i,j)=>btn('preset79:'+i,['自适应','省电','均衡','精细'][j],(cfg.quality||0)===i?'on':'')).join('')+'<p>省电锁定 30 帧，均衡和精细以 60 帧为目标。自适应根据帧时间调节分辨率和阴影。</p>'+flex('长时间滑行',btn('saver81',cfg.saver81?'省电中 · 30 FPS':'开启续航模式',cfg.saver81?'on':''))+'<p>续航模式限制至 30 帧，减少远景和阴影开销。网页根据帧耗时调节，不读取手机温度。</p>'+flex('滑行数据',btn('meter79',cfg.perf69?'已显示':'已隐藏')))+
  card('<h3>本机记录</h3>'+[['画面尺寸',C.width+' × '+C.height],['系统省电保护',limit80()?'已限至 30 帧':host79?'未触发':'浏览器自适应'],['最近一秒帧时间 P95',s?s.p95+' ms':'—'],['输入至提交 P95',sys79.latency.length?r.inputP95+' ms':'—'],['开局首帧',r.firstFrame?r.firstFrame+' ms':'—'],['异常记录',r.errors.length]].map(([l,v])=>flex(l,'<b>'+v+'</b>')).join('')+'<p>只在滑行时计时。输入数据截至绘制提交，不包含屏幕显示延迟。无 UI 演示隐藏数据条。</p>')+
  btn('log79','导出测试记录','cta')+btn('clean79','清空本机测试记录','cta')+btn('settings','返回设置','cta')]
@@ -4655,7 +4707,7 @@ actions.meter79=()=>{cfg.perf69=!cfg.perf69;commit();showPage('device79',true)};
 actions.log79=()=>downloadData('TubeTrek_Device81.json',stats79());
 actions.clean79=()=>{clear79();sys79.samples=[];sys79.latency=[];sys79.total=sys79.changes=ready69=0;sys79.events=[];try{localStorage.ttFault79='[]'}catch{}showPage('device79')};
 const baseSettings79=pages.settings;
-pages.settings=()=>{let a=baseSettings79();a[1]=btn('release80','雪场快报　·　V8.1　›','cta')+btn('data80','隐私与数据管理　›','cta')+btn('device79','手机画质与设备测试　›','on cta')+a[1];return a};
+pages.settings=()=>{let a=baseSettings79();a[1]=btn('release80','雪场快报　·　V8.2　›','cta')+btn('data80','隐私与数据管理　›','cta')+btn('device79','手机画质与设备测试　›','on cta')+card(flex('舒适镜头',btn('toggle:calm82',cfg.calm82?'已开启':'开启',cfg.calm82?'on':''))+'<p>减少侧倾、冲击震动与视角拉伸，保持滑行速度。</p>')+a[1];return a};
 function pointer79(e){
  if(input69)return;
  const n=clock79();input69=Number.isFinite(e.timeStamp)&&e.timeStamp>0&&e.timeStamp<=n&&n-e.timeStamp<900?e.timeStamp:n
@@ -4707,8 +4759,8 @@ actions.news80=async()=>{
 };
 pages.release80=()=>{
  const i=feature80(),[name,h,c]=cards80[i];
- return ['雪场快报', '<div class="feature80" style="--glint:#'+c+'"><small>TUBE TREK　/　8.1　　今日路线</small><h3>'+name+'</h3><p>'+h+'</p><div class="strip">'+btn('go66:'+(11+i),'出发　▶','gold')+btn('go66:'+(11+i)+':demo','无 UI 演示')+'</div></div>'+
- card('<h3>畅滑更新 · 8.1</h3><p>长屏适配、单手氮气和触控校准现已开放。长时间游玩可切换续航模式。</p>'+btn('device79','手机画质与续航','cta'))+card('<h3>全新旅程</h3><p>新增 9 个章节、90 关。世界地图中可直接观看锁定关卡的演示。</p><div class="strip">'+btn('chapter:11','第 12 章')+btn('chapter:19','第 20 章')+btn('globe','环球')+'</div>')+
+ return ['雪场快报', '<div class="feature80" style="--glint:#'+c+'"><small>TUBE TREK　/　8.2　　今日路线</small><h3>'+name+'</h3><p>'+h+'</p><div class="strip">'+btn('go66:'+(11+i),'出发　▶','gold')+btn('go66:'+(11+i)+':demo','无 UI 演示')+'</div></div>'+
+ card('<h3>滑行物理 · 8.2</h3><p>顺势入弯，制动蓄力，松开后接氮气。连续反向压弯可获得额外冲刺。易晕动时可开启舒适镜头。</p>'+btn('device79','手机画质与续航','cta'))+card('<h3>全新旅程</h3><p>新增 9 个章节、90 关。世界地图中可直接观看锁定关卡的演示。</p><div class="strip">'+btn('chapter:11','第 12 章')+btn('chapter:19','第 20 章')+btn('globe','环球')+'</div>')+
  card('<h3>浮动摇杆</h3><p>把右拇指放在圆盘内，以落指点为中心轻推。向下斜拉可漂移。</p>'+btn('controls71','调整操控','cta'))+
  (enabled77()?btn('news80','刷新推荐路线','cta'):'')+btn('data80','数据管理与反馈','cta')];
 };
@@ -4730,7 +4782,7 @@ function startup80(){
 actions.logConsent80=()=>{cfg.log80=!cfg.log80;if(!cfg.log80)try{localStorage.removeItem('ttFault79')}catch{}commit();showPage('data80',true)};
 actions.events80=()=>{cfg.stats=!cfg.stats;commit();showPage('data80',true)};
 actions.clearReports80=()=>{if(!confirm('清除本机事件和性能记录？角色与进度将保留。'))return;report.rows=[];actions.clean79();try{localStorage.removeItem('ttStats')}catch{}showPage('data80')};
-actions.feedback80=()=>downloadData('TubeTrek_Feedback81.json',{version:'8.1',issue:$('#issue80').value,quality:cfg.quality||'auto',controls:opt71.layout,inputP95:pct79(sys79.latency,.95),samples:sys79.samples.slice(-60),errors:sys79.events.map(x=>x.type)});
+actions.feedback80=()=>downloadData('TubeTrek_Feedback82.json',{version:'8.2',issue:$('#issue80').value,quality:cfg.quality||'auto',controls:opt71.layout,inputP95:pct79(sys79.latency,.95),samples:sys79.samples.slice(-60),errors:sys79.events.map(x=>x.type)});
 pages.data80=()=>['隐私与数据',card('<h3>本机与联网</h3><p>进度、设置和备份存于本机。性能报告默认在内存中生成。以下开关仅控制本机记录。分享报告前请检查内容。</p><p>使用配套服务时，账号同步会传送进度与地区，发布成绩会提交赛手编号、用时和轨迹。刷新推荐只读取本站路线配置。没有真实广告或扣费。</p>'+
  flex('试玩事件 · 最多 800 条',btn('events80',cfg.stats?'已开启':'已关闭',cfg.stats?'on':''))+flex('保留最近 15 条异常',btn('logConsent80',cfg.log80?'已开启':'已关闭',cfg.log80?'on':''))+btn('clearReports80','清除本机测试记录','cta'))+
  card('<h3>问题反馈</h3><p>选择问题类型，导出最近一分钟的性能样本和异常类别。文件由你自行分享，不含绑定码或存档。</p><select id="issue80" class="entry77">'+['运行卡顿','画面异常','操控失灵','存档问题','其他'].map(v=>'<option>'+v+'</option>').join('')+'</select>'+btn('feedback80','保存反馈文件','cta'))+
@@ -4776,14 +4828,14 @@ const wobble=hit>0?sin((1.35-hit)*19)*smooth(hit/1.2):0;
 const reach=jump>0?smooth((airTime/flightLen-.68)/.21):0;
 const fold73=smooth((speed-21)/14)*(1-tuck),coil73=abs(ctl71.slide)*(1-tuck),push73=startPush*sin(PI*sessionTime*3.8);
 const crouch=.074*strike*(1-smooth(impactAge/.155))+.086*coil75-.044*lift75+.052*tuck+.043*fold73+.033*coil73+.045*abs(d72.load)+pre*.12+.038*tuck+.038*nod+.037*loadG+.09*squash+.044*startPush;
-const lean=(torso+.105*ctl71.slide+.055*d72.load)*(1-tuck)+wobble*.16-.19*side65*recoil65;
+const lean=(torso+.064*feel82.lean+.105*ctl71.slide+.055*d72.load)*(1-tuck)+wobble*.16-.19*side65*recoil65;
 const pitch=.113*coil75-.08*lift75-.074*tuck+.104*fold73+.036*push73-.08*ctl71.brake+.145*ctl71.press*(1-tuck)+.18*recoil65+nod*(1-.75*tuck)+.2*startPush+.085*squash-.1*reach-.14*salute;
 const grip=max(smooth((speed-16)/7),ctl71.throttle*.65)*(1-tuck)*(1-reach);
 const breath=(mode=='home'?.022*sin(clock*(2.22+pet*.041))+.024*max(0,sin(clock*2+pet))**6:0)+happy*(pet%3==0?.133:.037)+.009*sin(clock*3.5)+.036*salute*sin(celebrate*11);
 
 let angle=stuntPos*tau,barrel=abs(trickType)==1?trickType*angle:0,salto=trickType==0?angle:trickType==2?-angle:0;
 
-let compression=clamp((impactAge<.17?.13*strike*(1-smooth(impactAge/.17)):0)+.088*coil75-.034*lift75+.239*recoil65+.38*squash+.044*loadG+.105*pre,-.09,.31);
+let compression=clamp((impactAge<.17?.13*strike*(1-smooth(impactAge/.17)):0)+.088*coil75-.034*lift75+.239*recoil65+.38*squash+.022*loadG+.105*pre+feel82.press*.65,-.10,.335);
 let bodyYaw=(dressing?0:mode=="home"?.08*sin(clock*1.5):0)+Math.atan(curve(z)+v*.036)-skid*.38-ctl71.slide*.26+wobble*.22,yaw=bodyYaw+((launchYaw||0)-bodyYaw)*tuck;
 if(mode=='finish')yaw+=salute*.17*sin(rhythm*(.74+pet%4*.09));if(dressing)yaw+=clock*.94-.38*sin(clock*1.88);else if(mode=='home')yaw=PI+(view==='look78'?pose78:.166*sin(clock*.97))+.034*sin(clock*2);else if(mode=='finish')yaw+=PI*smooth(celebrate/.56)+salute*(pet%3==2?.43:.15)*sin(rhythm*.54);let r=(roll*.113-.153*x*bowl(z)+.064*skid)*(1-tuck)+barrel,b=Math.atan(tilt+(jump?0:relief(z+.5)-relief(z-.5)))*(1-tuck)+salto;
 let cr=cos(r),sr=sin(r),cb=cos(b),sb=sin(b),cy=cos(yaw),sy=sin(yaw);
@@ -4846,13 +4898,15 @@ for(let i=0;i<=12;i++){
 }
 // Transform directly in the packed buffer. Do not allocate vectors per vertex.
 let pivot=.54-.14*compression,spread=1+compression*.28;
+let side82=feel82.side,sx82=spread+.053*kick64-.38*abs(side82),sy82=1-compression,sz82=spread-.105*kick64+.24*abs(side82);
 const large79=mode==='home'&&!dressing&&view!=='look78',localScale=large79?1.14:1;
 for(let i=from;i<written;i+=10){
  const tyre=i>=tireFrom&&i<tireEnd;
  for(let j=0;j<=3;j+=3){
   let off=i+j,X=geo[off],Y=geo[off+1],Z=geo[off+2];
   if(tyre){
-   if(!j){X*=spread+.053*kick64;Y*=1-compression;Z*=spread-.105*kick64}
+   if(!j){let inner=clamp(X*side82,-.12,.12);X=X*sx82+(Y-.23)*side82;Y=Y*sy82-inner*.51;Z*=sz82}
+   else{let nx=X/sx82,ny=Y/sy82;X=nx+.51*side82*ny;Y=ny-side82*nx;Z/=sz82}
   }else{
    if(!j)Y-=.36;
    let h=cc*Y-ss*X;X=cc*X+ss*Y;Y=h*cp-Z*sp;Z=h*sp+Z*cp;
@@ -5296,14 +5350,14 @@ let homeView=mode=='home',back=homeView?5.4:boom+(shoot?camDist:cfg.distance||0)
 let eye=at(z-back,cam,3.56),aim=at(z+6,x*.74,1.12);
 if(homeView){aim[1]-=1.1;eye[0]=eye[0]*.75+(center(z)-curve(z)*back+cam)*.25}
 else{
-  let motion=cfg.motion?1:0,deflect=motion*(kick64*(.072*sin(clock*56)-.102*side65)+shiver*.23*sin(clock*67)+flyBy*.07*sin(clock*46));
+  let motion=cfg.motion?(cfg.calm82?.16:1):0,deflect=motion*(kick64*(.072*sin(clock*56)-.102*side65)+shiver*.23*sin(clock*67)+flyBy*.07*sin(clock*46));
   eye[0]+=(center(z)-camTurn*back-center(z-back))*.22+deflect;
   let lift=3.49+.34*abs(preview69)+.84*abs(drift68)+.43*abs(lead68)+growth*.41-motion*.115*kick64+.91*spring-.61*cabin+.24*focus+.22*growth;
   let settle=impactAge<.57?strike*.35*sin(impactAge*21)*exp(-9*impactAge):0;
   eye[1]=height(z-back)+lift+motion*(rattle-settle+deflect*.55);
   eye[1]=max(eye[1],height(z-3)+1.65);
   if(inside(z-back))eye[1]=min(eye[1],height(z-back)+4.35);
-  const ahead=5.9+1.45*focus,dist=back+ahead;
+  const ahead=5.9+(1.45+.72*motion)*focus,dist=back+ahead;
   aim[2]=z+ahead;
   aim[0]=center(z)+.50*drift68+.62*lead68+.47*preview69+x*.965+(center(z)+x*.965-eye[0])*ahead/back
       +clamp((camTurn-(center(z)+cam-eye[0])/back)*2.12,-.86,.86)+clamp(v*.065,-.46,.46);
@@ -5311,11 +5365,21 @@ else{
   let pitchLine=.77*roadPitch+.23*(camGrade+(relief(z+11)-relief(z-4))/15);
   aim[1]=eye[1]+dist*(pitchLine-(lift-.61-.4*spring)/back+.225+.026*focus)
      +.28*motion*settle;
+  aim[0]+=(feel82.look*(1-.75*cabin)+feel82.aim*focus)*(.42+.58*motion);
+  aim[1]+=clamp(dist*feel82.land*focus*.33,-.64,.55)-.11*motion*feel82.free;
+  eye[1]-=motion*feel82.impact*.14;
 }
 if(super74()&&!homeView){
  let rim=smooth((abs(drift68)-.1)/.46);
  eye[1]+=.39*rim;aim[1]+=.24*rim;aim[0]+=clamp(lead68*.72,-.46,.46);
  if(airStart74>=0){eye[1]+=jump*.37;aim[1]+=jump*.66}
+}
+if(!homeView&&!shoot){
+ // Keep the sightline over convex terrain and below cabin beams.
+ let bottom=height(z-back)+1.16;
+ for(let j=1;j<5;j++){let t=j/5;bottom=max(bottom,(height(z-back*(1-t))+.45-(height(z)+jump+.92)*t)/(1-t))}
+ let high=inside(z-back)?height(z-back)+4.26:Infinity;
+ let lift82=clamp(eye[1],min(bottom,high),high)-eye[1];eye[1]+=lift82;aim[1]+=.34*lift82
 }
 if(!homeView&&!auto&&!shoot&&mode=='play')aim[1]-=smooth((opt71.size-106)/44)*.66;
 if(!homeView&&sessionTime<.68&&z<15){
@@ -5325,7 +5389,7 @@ if(!homeView&&sessionTime<.68&&z<15){
 if(view=='levels'||view=='globe'){eye=at(z-6,.36,4.3);aim=at(z+12,0,.93)}
 if(dressing){eye=at(-3.2,0,1.85);aim=at(0,0,.45)}
 if(view==='look78'){eye=at(z-3.1,0,1.76);aim=at(z,0,.731)}eye=world67(eye);aim=world67(aim);let front=N(D(aim,eye)),right=N(cross(up,front)),top=cross(front,right),anchor=world67(at(z+13));
-if(cfg.motion){right=N(V(right,M(top,bank-.091*drift68-.042*preview69)));top=cross(front,right)}gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.bindFramebuffer(gl.FRAMEBUFFER,F);gl.viewport(0,0,R,R);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(depth);tint(depth);vec(depth,'anchor',anchor);
+if(cfg.motion){right=N(V(right,M(top,(cfg.calm82?.12:1)*(bank-.091*drift68-.042*preview69))));top=cross(front,right)}gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.bindFramebuffer(gl.FRAMEBUFFER,F);gl.viewport(0,0,R,R);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(depth);tint(depth);vec(depth,'anchor',anchor);
 for(let [i,b] of chunks)if(i>=j-1&&i<=j+(C.width<=468?1:2))renderMesh(b);renderMesh(dynamic);
 gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,C.width,C.height);gl.clear(gl.DEPTH_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.useProgram(sky);projection81(sky);tint(sky);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);flt(sky,'snow',snow);flt(sky,'yaw',front[0]);flt(sky,'pitch',front[1]*.54);gl.drawArrays(gl.TRIANGLES,0,3);
 gl.enable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.useProgram(main);projection81(main);tint(main);
