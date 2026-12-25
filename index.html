@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#103661"><link rel="apple-touch-icon" href="./icon-192.png"><title>超级雪山农场 V8.5 · TUBE TREK</title>
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#103661"><link rel="apple-touch-icon" href="./icon-192.png"><title>超级雪山农场 V8.6 · TUBE TREK</title>
 <style>*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 [hidden],main.demo button,main.demo #chain,main.demo #badge,main.demo #hud,main.demo #speed,main.demo #place,main.demo #fork{display:none!important}
 body{margin:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 22%,#245575,#0a2139 68%);height:100dvh;overflow:hidden;font:700 16px/1.3 "Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:white}
@@ -423,7 +423,51 @@ main[data-view=home] footer{bottom:calc(21.5cqw + var(--extra81)*.12)}
 #runGoal .heat85:after{content:"";position:absolute;bottom:.2cqw;left:0;right:0;height:.8cqw;border-radius:1cqw;background:linear-gradient(90deg,#23e5fa,#ffda58 var(--heat),#506581 var(--heat))}
 #runGoal .fire85{color:#ffdf56;text-shadow:0 0 2cqw #ff793f}
 #hub .rush85{background:radial-gradient(ellipse at 95% 5%,#ff945099,transparent 57%),linear-gradient(127deg,#52207c,#164b88);border:1px solid #ffbd75}
-</style><main><div id="boot80"><svg width="38%" viewBox="0 0 140 58"><path fill="#6eb6ed" d="M2 58 36 16 49 31 74 0 96 27 110 16 138 58Z"/><path fill="white" d="m23 33 13-17 13 15-11-4-5 6-2-5zm28-5L74 0l24 30-21-11-8 8-3-9zm47 0 12-12 14 21-15-11-3 6z"/></svg><strong>TUBE<br><span>TREK</span></strong><i></i><small>雪场准备中　·　8.5</small></div><div id="perf69" hidden></div><canvas width="720" height="1280"></canvas><style>
+
+/* Shared chrome, with independent shapes for maps, icons and game controls. */
+main{--edge86:inset 0 .32cqw .24cqw #d9f6ff44,0 .72cqw 0 #092847,0 1.1cqw 1.6cqw #06244730;--blue86:linear-gradient(180deg,#285e8c,#0d345d);--line86:1px solid #9fdcff99;--corner86:3.55cqw}
+main[data-view=home] :is(#closet,#purse,#prefs,#sound){
+ top:3cqw;height:11.5cqw;min-height:11.5cqw;box-sizing:border-box;box-shadow:var(--edge86);border:var(--line86);background:linear-gradient(#1c4e78f5,#0d3053f5);border-radius:4cqw}
+main[data-view=home] #closet{left:3cqw;width:26cqw}
+main[data-view=home] #purse{left:31cqw;width:39cqw;align-items:center;justify-content:center;gap:2.3cqw}
+main[data-view=home] #prefs{left:72cqw}
+main[data-view=home] :is(#sound,#prefs){width:11.5cqw;min-width:11.5cqw;padding:0}
+main[data-view=home] #closet .medal82{width:9.45cqw;height:9.45cqw;margin-left:.22cqw}
+main[data-view=home] #sub{border:var(--line86);height:9.6cqw;border-radius:4cqw;min-width:51cqw;box-shadow:var(--edge86);background:linear-gradient(155deg,#135783,#082d53)}
+main[data-view=home] #rail69 button{
+ box-sizing:border-box;top:calc(68.6cqw + var(--r)*19.15cqw + var(--extra81,0px)*.43);left:3cqw;width:14.85cqw;height:16.25cqw;min-height:0;grid-template-rows:10.45cqw 5.05cqw;align-items:center;justify-content:stretch;align-content:center;
+ background:linear-gradient(160deg,#2d638feb,#0b325df7 82%);border:1px solid #bcf1ffcc;border-radius:4.2cqw;box-shadow:var(--edge86);filter:none}
+main[data-view=home] #rail69 button.rt{left:auto;right:3cqw}
+main[data-view=home] #rail69 svg{width:9.7cqw;height:9.7cqw;transform:none;filter:drop-shadow(0 .42cqw .3cqw #051c4c80)}
+main[data-view=home] #rail69 b{background:none;box-shadow:none;margin:0 0 .38cqw;border:none;min-width:0;width:100%;font-weight:850;font-size:3.25cqw;line-height:4.5cqw;letter-spacing:.08em;text-shadow:0 .35cqw #042448}
+main[data-view=home] #rail69 sup{right:-1.05cqw;top:-1.05cqw;display:grid;place-items:center;min-width:4.55cqw;height:4.55cqw;font-size:2.8cqw;border-width:.38cqw;line-height:1;box-shadow:0 .45cqw .7cqw #032b5480}
+main[data-view=home] #go,main[data-view=home] nav{width:82cqw;animation:none}
+main[data-view=home] #go{border-radius:5.2cqw;letter-spacing:.16cqw;font-size:6.55cqw}
+main[data-view=home] nav{gap:2.6cqw;margin-top:1.1cqw}
+main[data-view=home] nav button{box-shadow:var(--edge86);background:var(--blue86);border:var(--line86);height:11.7cqw;border-radius:var(--corner86);gap:1.8cqw}
+main[data-view=home] #dock{align-items:center;gap:1cqw;height:16.7cqw;padding:1cqw 2cqw 1.4cqw;background:linear-gradient(#184775f7,#0a2649);border-top:1px solid #a2e8ffc4}
+main[data-view=home] #dock button{height:13.8cqw;min-height:0;border-radius:var(--corner86);margin:0;gap:.75cqw;padding:0;font-size:3.4cqw}
+main[data-view=home] #dock button .ic{width:5.9cqw;height:5.9cqw}
+main[data-view=home] #dock button[data-do=modes]{background:linear-gradient(#12cfc9,#057eaa);box-shadow:inset 0 .3cqw #93fffa,0 .6cqw #032342}
+#hub h2{line-height:1.15;letter-spacing:.02em}
+#hub :is(.cta,.strip>button,.flex>button):not(.close,.node,.lot67,.chapter){border-radius:var(--corner86);font-weight:800;line-height:1.22;min-width:0;text-align:center;overflow-wrap:anywhere}
+#hub :is(.strip,.fest>.flex){align-items:stretch;gap:2.2cqw}
+#hub .strip>button{padding-inline:1.2cqw}
+#hub .fest>.flex>button:only-of-type{flex:0 0 auto}
+#hub .fest>.flex>button:not(:only-of-type){flex:1;max-width:none;min-height:11.4cqw}
+#hub .card,#hub .fest{border-radius:4.5cqw}
+#hub h2 button.close{background:var(--blue86);border:var(--line86);box-shadow:var(--edge86);border-radius:var(--corner86)}
+main:not([data-view=home]) :is(#pause,#sound,#exit){border-radius:var(--corner86);box-shadow:var(--edge86);border:var(--line86)}
+main[data-view=finish] :is(#nextLevel,#rewardBtn){width:81cqw;left:9.5cqw;border-radius:var(--corner86)}
+main:not([data-view=home]) footer :is(button,#go){border-radius:var(--corner86)}
+#runGoal .coach86{display:inline-flex;gap:2cqw;align-items:center;max-width:91cqw;background:linear-gradient(115deg,#07264af5,#10517afa);border:1px solid #99eaff99;box-shadow:0 .65cqw 1cqw #05234433;border-radius:3.25cqw;padding:1.2cqw 3cqw 1.2cqw 1.3cqw;font-weight:800;line-height:1.3}
+#runGoal .coach86 b{border-radius:2cqw;background:#8ff7ec;color:#063453;padding:1cqw 1.55cqw;text-shadow:none;white-space:nowrap;font-size:3cqw}
+main[data-view=home] :is(#rail69 button,#dock button,nav button,#go):active{transform:translateY(.55cqw) scale(.974);filter:brightness(1.15)}
+html:not([lang=zh-CN]) main[data-view=home] :is(#dock button,#rail69 b){font-size:2.48cqw;letter-spacing:0}
+@media(prefers-reduced-motion:reduce){button,#rail69 sup{animation:none!important;transition:none!important}}
+
+
+</style><main><div id="boot80"><svg width="38%" viewBox="0 0 140 58"><path fill="#6eb6ed" d="M2 58 36 16 49 31 74 0 96 27 110 16 138 58Z"/><path fill="white" d="m23 33 13-17 13 15-11-4-5 6-2-5zm28-5L74 0l24 30-21-11-8 8-3-9zm47 0 12-12 14 21-15-11-3 6z"/></svg><strong>TUBE<br><span>TREK</span></strong><i></i><small>雪场准备中　·　8.6</small></div><div id="perf69" hidden></div><canvas width="720" height="1280"></canvas><style>
 #tools71{display:flex;gap:1.6cqw;margin-top:2.6cqw;pointer-events:auto}
 #tools71 button,#tune71{min-height:9.5cqw;padding:0 3cqw;font-size:3.55cqw;border-radius:5cqw;background:linear-gradient(#1e5684f0,#0b2e54f0);border:.4cqw solid #b9ebffb8}
 #tools71 .ic{color:#76ffe9;width:4.3cqw;height:4.3cqw}
@@ -521,7 +565,7 @@ main[data-view=play] #hand68{bottom:27%}
 <select id="list" aria-label="新增物体列表"></select><p>编辑选定路线上的新增物体，改动保存在本浏览器。</p>
 <div><button id="manual">从头试玩</button></div></div></div><div id="lens" hidden class="sheet"><h3>无界面录制</h3><div>取景<select id="vista" aria-label="快速取景"><option value="">载入场景与天气…</option></select></div><div>天气<select id="wx"><option value="-1">跟随设置</option><option value="0">晴日</option><option value="1">落日</option><option value="2">月夜</option><option value="3">圣诞雪夜</option><option value="4">暴风雪</option><option value="5">极光</option><option value="6">玫瑰晨雾</option><option value="7">蓝调暮雪</option><option value="8">极光风暴</option><option value="9">金色冰雾</option><option value="10">薄荷初雪</option><option value="11">紫藤暮光</option><option value="12">日出云海</option><option value="13">深海极夜</option><option value="14">琥珀晚霞</option></select></div><div class="labels"><span>起点</span><span>视距</span></div><div><input type="number" min="0" max="1490" id="startAt" aria-label="起点米数" value="0"><span>米</span><select id="camset" aria-label="视距"><option value="0">标准追尾</option><option value="-.85">近景跟随</option><option value="1.25">广角远景</option></select></div>
 <div class="labels"><span>滑行速度</span><span>时长</span></div><div><select id="pace" aria-label="速度"><option value="1">正常速度</option><option value=".75">0.75 倍慢放</option><option value="1.25">1.25 倍速</option></select><select id="length" aria-label="录制长度"><option value="6">6 秒</option><option value="10">10 秒</option><option selected value="15">15 秒</option><option value="30">30 秒</option><option value="0">至终点</option></select></div>
-<div>输出<select id="pixels"><option value="720">720 × 1280</option><option value="1080">1080 × 1920</option></select><select id="batch"><option value="1">单镜头</option><option value="3">三机位连录</option></select></div><div>失误时间<input id="dropAt" type=number min=0 max=90 value=0> 秒</div><div>走线<input id="cues" maxlength=160 placeholder="2:-2, 4:3, 6:0"></div><p>按成片秒数指定横移目标，左 −3 到右 3，每次接管 1 秒。失误设为 0 关闭。连录依次使用三个视距，轻点结束整组。</p><div><button id="preview">镜头预览</button><button id="film">开始录制</button></div><p>轻点画面提前结束。WebM · 30 fps，音效跟随静音开关。</p></div><div id="clips"></div><p id="notice"></p><a hidden id="clip">保存录制视频</a></article><article id="wardrobe" hidden><strong>滑手衣橱</strong><button id="collection">收藏室</button><div id="xp"></div><div id="looks"></div><button id="back">返回雪场</button></article><article id="guide" hidden><h2>滑行指南</h2><p><b>左右转向</b>右手滑按方向盘，可斜向加速。向下刹车，停稳持续按住 0.6 秒倒退。左手轻点闪电释放氮气。</p><p><b>跳跃与连击</b>对准黄色跳板自动翻滚，落地前稳住方向就能加速。落地后 3.25 秒内再次起跳可连击。</p><p><b>看清障碍</b>木栏、冰墙、雪人和木箱都能撞碎。避开草垛、拖拉机和雪球，保住三颗心。</p><p><b>无界面演示</b>轻点画面可退出演示。打开导演台可编辑路线和录制视频。</p><button id="got">知道了</button><small>Tube Trek　·　V8.5</small></article><article id="hub" hidden></article><section><button id="purse" hidden></button><button id="bonus" hidden>测试 · 金币翻倍</button><button id="loot67" hidden></button><button id="rewardBtn" hidden></button><div id="rail69"></div><div id="dock"></div><button id="prefs" aria-label="设置">⚙</button><button id="help" aria-label="滑行指南">?</button><button id="studioBtn">导演台</button><button id="closet">装扮</button><button id="nextLevel" hidden>下一关</button><button id="exit" hidden>返回首页</button><div id="brand"><svg id="wordmark" viewBox="0 0 360 224" role="img" aria-label="Tube Trek">
+<div>输出<select id="pixels"><option value="720">720 × 1280</option><option value="1080">1080 × 1920</option></select><select id="batch"><option value="1">单镜头</option><option value="3">三机位连录</option></select></div><div>失误时间<input id="dropAt" type=number min=0 max=90 value=0> 秒</div><div>走线<input id="cues" maxlength=160 placeholder="2:-2, 4:3, 6:0"></div><p>按成片秒数指定横移目标，左 −3 到右 3，每次接管 1 秒。失误设为 0 关闭。连录依次使用三个视距，轻点结束整组。</p><div><button id="preview">镜头预览</button><button id="film">开始录制</button></div><p>轻点画面提前结束。WebM · 30 fps，音效跟随静音开关。</p></div><div id="clips"></div><p id="notice"></p><a hidden id="clip">保存录制视频</a></article><article id="wardrobe" hidden><strong>滑手衣橱</strong><button id="collection">收藏室</button><div id="xp"></div><div id="looks"></div><button id="back">返回雪场</button></article><article id="guide" hidden><h2>滑行指南</h2><p><b>左右转向</b>右手滑按方向盘，可斜向加速。向下刹车，停稳持续按住 0.6 秒倒退。左手轻点闪电释放氮气。</p><p><b>跳跃与连击</b>对准黄色跳板自动翻滚，落地前稳住方向就能加速。落地后 3.25 秒内再次起跳可连击。</p><p><b>看清障碍</b>木栏、冰墙、雪人和木箱都能撞碎。避开草垛、拖拉机和雪球，保住三颗心。</p><p><b>无界面演示</b>轻点画面可退出演示。打开导演台可编辑路线和录制视频。</p><button id="got">知道了</button><small>Tube Trek　·　V8.6</small></article><article id="hub" hidden></article><section><button id="purse" hidden></button><button id="bonus" hidden>测试 · 金币翻倍</button><button id="loot67" hidden></button><button id="rewardBtn" hidden></button><div id="rail69"></div><div id="dock"></div><button id="prefs" aria-label="设置">⚙</button><button id="help" aria-label="滑行指南">?</button><button id="studioBtn">导演台</button><button id="closet">装扮</button><button id="nextLevel" hidden>下一关</button><button id="exit" hidden>返回首页</button><div id="brand"><svg id="wordmark" viewBox="0 0 360 224" role="img" aria-label="Tube Trek">
 <defs>
 <linearGradient id="frost" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#fff"/><stop offset=".54" stop-color="#d0f3ff"/><stop offset="1" stop-color="#8cdfff"/></linearGradient>
 <linearGradient id="sunny" x2="0" y2="1"><stop stop-color="#fff99c"/><stop offset=".48" stop-color="#ffdd34"/><stop offset=".51" stop-color="#ffc31d"/><stop offset="1" stop-color="#ff9517"/></linearGradient>
@@ -1057,7 +1101,7 @@ for(let j=-2;j<3;j++){let a=at(h,j*1.38,6.4);mat=4;box(offset(a,0,0,-.23),1.13,.
 for(let i of [2,7,12]){beam(at(p+i,-5,5.35),at(p+i,5,5.35),.28,.28,wood);mat=4;oval(at(p+i,0,5.12),.26,.23,'ffdf89');mat=0}
 }
 function ramp(o){
-let {p,u}=o,A=(l,t,h=0)=>at(p+t,u+l,.035+(t+3.6)*.25+h);
+let {p,u}=o,f=o.lift86?8.4/3.6:1,A=(l,t,h=0)=>at(p+t*f,u+l,.035+(t+3.6)*.25*f+h);
 mat=4;quad(A(-1.5,-3.6),A(1.5,-3.6),A(1.5,0),A(-1.5,0),'ffae08');
 for(let t of [-3.4,-1.95])for(let s of [-1,1])quad(A(0,t+.6,.035),A(s*1.38,t,.035),A(s*1.38,t+.61,.035),A(0,t+1.21,.035),'fffbe5');
 mat=0;for(let s of [-1,1]){tri(A(s*1.5,-3.6),A(s*1.5,0),at(p,u+s*1.5),'cf5f14');beam(A(s*1.47,-3.6),A(s*1.47,0),.085,.1,'fff8bc')}
@@ -1782,6 +1826,10 @@ function steerStep(dt,mat,axis,air){
     if(!opt71.drive||ctl71.brake||ctl71.idle)desired*=smooth(abs(speed)/3.2)
   }
   if(run76.active&&!auto&&!axis&&!drag&&!air&&!ctl71.brake&&!d72.carving){desired=clamp((run76.active.u-x)*4,-3,3);k=10}
+  if(!held&&!air&&!ctl71.brake&&!d72.carving&&assist86()&&!run76.active){
+   let pad=pads.find(o=>!o.used&&o.p>z&&o.p-z<16&&o.l===lane(o.p));
+   if(pad&&abs(pad.u-x)<2.35){desired=clamp((pad.u-x)*4,-3.6,3.6);k=11}
+  }
   let lastV=v;
   if(!air)v-=bowl(z)*x*dt*5.4;
   if(!auto&&!shoot){
@@ -1796,7 +1844,7 @@ function steerStep(dt,mat,axis,air){
   let metric=Math.hypot(1,cross83);
   if(!held&&!d72.carving)k*=1-.90*smooth(abs(cross83)/.59);
   if(desired*cross83>0)desired/=1+(metric-1)*(.92-.26*smooth((speed-14)/16));
-  v-=dt*(17.4+(held?0:4.65))*cross83/(metric*metric);
+  v-=dt*(17.4+(held?0:5.35))*cross83/(metric*metric);
   if(abs(x)>3.65&&x*v>0)v*=exp(-dt*9*smooth((abs(x)-3.65)/.35))
  }
  v=dampTo(v,desired,k,dt);
@@ -1904,7 +1952,7 @@ let threat=objects.find(o=>o.p>p&&o.p-p<12&&o.l==lane(o.p)&&[5,6,7].includes(o.t
 if(next)line=next.u+.52*a.d;else if(threat)line=motion(threat,timer+(threat.p-p)/a.vel)>0?-3:3;
 if(lane(p)==lane(z)&&abs(z-p)<3.5&&abs(line-x)<1.6&&!next)line=clamp(x+2*a.d,-4,4);
 a.u+=clamp((line-a.u)*6,-8,8)*dt;
-a.stun=max(0,a.stun-dt);a.vel+=dt*(((challenge=='out'?14.42+a.i*.36:17.85+a.i*.8)+1.7*sin(p*.065+a.i)+clamp((z-p)*.063,-2.7,2.7)+(ice(p)?1.8:0)-a.vel)-8.3*(slope(p)+.15));
+a.stun=max(0,a.stun-dt);a.vel+=dt*(((challenge=='out'?14.42+a.i*.36:opening86()?(level===2?16.9:19.2)+a.i*.8:17.85+a.i*.8)+1.7*sin(p*.065+a.i)+clamp((z-p)*.063,-2.7,2.7)+(ice(p)?1.8:0)-a.vel)-8.3*(slope(p)+.15));
 a.p+=a.vel*dt;
 if(next&&a.p>=next.p){a.hop=1;a.vel+=2.45}
 if(a.hop>0){a.hop=max(0,a.hop-dt/1.24);a.h=sin(PI*a.hop)*3.25+.87*a.hop}else a.h=next?max(0,.9-.25*(next.p-p)):0;
@@ -1929,7 +1977,7 @@ stuntPos=0;impulse=.12;afterglow=.24;
 msg(trickType==0?'后空翻':trickType==2?'前空翻':trickType>0?'右侧翻':'左侧翻');ttl=.54;
 }
 function touchdown(){thump76();buzz(Math.round(19*strike));
-let soft=abs(v)<5.1&&airTime>.71&&stuntPos>.96&&hit<=0;
+let soft=abs(v)<5.1+assist86()*.5&&airTime>.71&&stuntPos>.96&&hit<=0;
 impactAge=0;stuntTime=1.06;clean=soft;chain=windowLeft>0?chain+1:1;
 windowLeft=chainLimit;bestChain=max(bestChain,chain);
 if(soft){track("perfect_landing");perfects++;charge71(11+min(4,chain)*2);power=1.26+min(chain-1,3)*.14;impulse=.24;afterglow=.46;
@@ -1952,12 +2000,23 @@ travel+=dt*(speed*.055+.46);
 if(!fall&&(jump>.12||rush>.28||fx75.fever>0)){let t=stream.at(-1);if(!t||z-t.p>.19)stream.push({p:z,u:x,h:jump+.21+rise(),age:0,angle:stuntPos*6.28318530718,dir:trickType,glow:power>0})}
 for(let o of stream)o.age+=dt;stream=stream.filter(o=>o.age<.26)}
 let dynamic,tilt=0,bounce=0,flight=0,roll=0;
-let boosts=0;function reset(){splash73=null;prepare67();reset68();firstFind=false;secretCount=warpLife=clearedTraps=0;spring=damper=bank=focus=rattle=0;boosts=0;
-resetTrick();sessionTime=perfects=bestChain=0;seed=51;force=null;choices=[0,0,0];init64();cracks65=[];pulse65=side65=0;if(super74())layout74();else if(practice71())course71();else if(summit70())route70();else if(challenge=='frost')frostCourse68();else if(challenge=='village')villageTrack67();else if(tour66())course66();else if(arena65())course65();else if(party64())partyCourse();else{makeCourse();levelLayout()}pads=objects.filter(o=>o.t==9);lanes76();x=v=z=jump=vy=timer=count=hit=boost=ttl=cam=roll=bounce=flight=broken=leaps=revives=fall=protection=landTime=accum=airTime=spin=drift=0;speed=13;hearts=3;tilt=slope(0);trail=[];shards=[];particles=[];drag=null;keys={};record=0;try{record=level?profile.times[level]||0:Number(localStorage.tubeFarm50)||0}catch{}clearRide();reset71();checkpointAt(0)}
-function checkpointAt(p){checkpoint=p;save={p,secretCount,clearedTraps,boosts,perfects,bestChain,count,broken,leaps,choices:[...choices],used:objects.map(o=>!!o.used)};if(p>0)keep81()}
-function revive(free68=false,recover81=false){run76.active=null;splash73=null;ctl71.burn=0;ctl71.block=ctl71.maxZ=save.p;reset68();surge67=0;bits64=[];kick64=hold64=0;if(!recover81)track("revive_click");if(challenge=="snow")storm=save.p-42;
+let boosts=0;function reset(){misses86=0;if(auto&&racing&&opening86())startRace();splash73=null;prepare67();reset68();firstFind=false;secretCount=warpLife=clearedTraps=0;spring=damper=bank=focus=rattle=0;boosts=0;
+resetTrick();sessionTime=perfects=bestChain=0;seed=51;force=null;choices=[0,0,0];init64();cracks65=[];pulse65=side65=0;if(super74())layout74();else if(practice71())course71();else if(summit70())route70();else if(challenge=='frost')frostCourse68();else if(challenge=='village')villageTrack67();else if(tour66())course66();else if(arena65())course65();else if(party64())partyCourse();else{makeCourse();levelLayout();if(opening86())design86()}pads=objects.filter(o=>o.t==9);lanes76();x=v=z=jump=vy=timer=count=hit=boost=ttl=cam=roll=bounce=flight=broken=leaps=revives=fall=protection=landTime=accum=airTime=spin=drift=0;speed=13;hearts=3;tilt=slope(0);trail=[];shards=[];particles=[];drag=null;keys={};record=0;try{record=level?profile.times[level]||0:Number(localStorage.tubeFarm50)||0}catch{}clearRide();reset71();checkpointAt(0)}
+function checkpointAt(p){checkpoint=p;save={p,layout86:1,extra86:smash86()?fx75.extra:0,field86:opening86()&&racing?opponents.map(a=>[a.p,a.u,a.vel,a.done]):null,secretCount,clearedTraps,boosts,perfects,bestChain,count,broken,leaps,choices:[...choices],used:objects.map(o=>!!o.used)};if(p>0)keep81()}
+function revive(free68=false,recover81=false){run76.active=null;splash73=null;ctl71.burn=0;ctl71.block=ctl71.maxZ=save.p;reset68();surge67=0;bits64=[];kick64=hold64=0;if(smash86()){
+  fresh75();fx75.extra=Number.isFinite(save.extra86)?clamp(save.extra86,0,2*save.count):0;
+  waves64=[];queue64=[];roll64=[];life64=combo64=0;
+  for(let o of objects)delete o.due
+ }
+ if(recover81&&opening86()&&racing)for(let a of opponents){
+  let q=save.field86?.[a.i];
+  if(Array.isArray(q)&&q.length===4&&q.every(Number.isFinite)){
+   a.p=clamp(q[0],0,end);a.u=clamp(q[1],-4,4);a.vel=clamp(q[2],0,35);a.done=clamp(q[3],0,timer)
+  }
+ }
+ if(!recover81)track("revive_click");if(challenge=="snow")storm=save.p-42;
 secretCount=save.secretCount;clearedTraps=save.clearedTraps;warpLife=0;resetTrick();bestChain=save.bestChain;perfects=save.perfects;revives++;z=save.p;boosts=save.boosts;count=save.count;broken=save.broken;leaps=save.leaps;choices=[...save.choices];objects.forEach((o,i)=>o.used=save.used[i]);particles=[];shards=[];trail=[];hearts=3;protection=1.8;speed=14;tilt=slope(z);x=v=cam=roll=flight=spin=fall=bounce=boost=hit=jump=vy=airTime=0;clearRide();if(!free68){timer+=3;if(racing)for(let t=0;t<360;t++)ai(1/120)}accum=0;msg(free68?"已复活 · 无罚时":'已复活　+3 秒')}
-function state(s){if(s==="fail")fail84=0;if(s=='pause')keep81();if(level&&!auto&&!shoot&&!racing&&!challenge&&(s=='fail'||s=='finish'))forget81();clear79();$('#perf69').hidden=true;input69=0;release71();deck71.hidden=s!='play'||auto||shoot;if(s=='pause'){drag=null;keys={}}if(s=='finish')celebrate=0;
+function state(s){if(s==="fail")fail84=0;if(s=='pause')keep81();if(level&&!auto&&!shoot&&(!racing||opening86())&&!challenge&&(s=='fail'||s=='finish'))forget81();clear79();$('#perf69').hidden=true;input69=0;release71();deck71.hidden=s!='play'||auto||shoot;if(s=='pause'){drag=null;keys={}}if(s=='finish')celebrate=0;
 $('#bonus').hidden=!(s=='finish'&&cfg.lab);if(s=='finish'){track('level_complete',count);rewarded=false;if(tutorial){profile.snow68.intro=1;profile.first=true;profile.tubes=[...new Set([...profile.tubes,1])];commit()}}if(s=='fail')track('level_fail',failText);
 if(s=='finish'&&level)scoreLevel();$('#dock').hidden=s!='home';$('#nextLevel').hidden=!(s=='finish'&&level&&level<200);$('main').classList.toggle('campaign',!!level);if(s=='home'){dock();sel=unlocked();chapter=floor((sel-1)/10)}$('#purse').hidden=s!='home';$('#purse').innerHTML=money();$('#rewardBtn').hidden=s!='finish';mode=s;$('#prefs').hidden=s!='home';$('main').dataset.view=s;dirty81=true;$('#help').hidden=s!='home';$('#studioBtn').hidden=s!='home';$('#closet').hidden=s!='home';$('#closet').innerHTML='<div class="medal82">'+portrait64(profile.animal||0,true)+'</div><span>Lv.'+(1+floor(xp/120))+'<em><i style="width:'+xp%120/1.2+'%"></i></em></span>';$('#race').hidden=s!='home';menu.hidden=s=='play';pause.hidden=s!='play'||auto;$('#exit').hidden=s=='home';$('#brand').hidden=s!='home';$('#result').hidden=s=='home';$('#map').hidden=s!='home';$('#retry').hidden=s=='home'||s=='finish';$('#demo').hidden=!$('#retry').hidden;drag=null;keys={};$('main').classList.toggle('demo',auto&&s=='play');
 let txt='',stats='<div class="row">'+[[floor(z),'米'],[count,'星星'],[timer.toFixed(1),'秒']].map(([n,l])=>'<div class="stat"><b>'+n+'</b>'+l+'</div>').join('')+'</div>';
@@ -1976,13 +2035,13 @@ if(super74()){if(s!='fail')txt=report74(s)}else if(practice71())txt=pause71();el
  if(s=='home'&&!profile.first)go.innerHTML=I('play')+' 开始滑行';
  if(s=='home'&&profile.snow68.intro==2&&unlocked()===2)go.innerHTML=I('play')+' 继续新手竞速';if(s=='home'&&profile.snow68.intro==1)go.innerHTML=I('play')+' 打开新手礼物';
  $('#nextLevel').innerHTML=bonusRace68?'领取补给后去度假村':level==1&&profile.snow68.intro==1?'开礼包 · 试穿滑圈':'下一关　›';
- if(s=='finish'&&bonusRace68)$('#nextLevel').innerHTML='前往雪山度假村';
+ if(s=='finish'&&level>=2&&level<10)$('#nextLevel').innerHTML='下一关 · '+lessons86[level];if(s=='finish'&&bonusRace68)$('#nextLevel').innerHTML='前往雪山度假村';
  if(s=='finish'&&level==1&&profile.snow68.intro==1)$('#rewardBtn').innerHTML='查看胜利宝箱';
  if(s=='fail'&&cfg.lab&&!cutLost&&challenge!='loop'&&!profile.snow68.revive){$('#bonus').hidden=false;$('#bonus').innerText='测试 · 免罚时复活'}
  else $('#bonus').innerText='测试 · 金币翻倍'
 }
-function home(){if(level&&!auto&&!shoot&&!racing&&!challenge&&(mode=='play'||mode=='pause'))forget81();trial68=false;bonusRace68=false;growth=0;tour63=false;track("session_end");classic();racing=false;auto=false;reset();state('home')}
-function begin(demo=false,race=false){if(level&&!demo&&!race&&!challenge&&!shoot)forget81();run70=Date.now()+'-'+(tokenRun+1);start69=performance.now();trial68=false;bonusRace68=!demo&&level==2&&profile.snow68.intro==2;if(bonusRace68)race=true;tour63=false;tutorial=level==1&&!profile.first&&!demo;tokenRun++;racing=race;growth=cuts=circuits=0;cutLost=false;storm=-37;if(racing){if(challenge=='out')raceField();else startRace()};audio();ac?.resume();auto=demo;plan=[-1,0,1];lap=0;reset();state('play');track('level_start');note(400,.3,990)}
+function home(){if(level&&!auto&&!shoot&&(!racing||opening86())&&!challenge&&(mode=='play'||mode=='pause'))forget81();trial68=false;bonusRace68=false;growth=0;tour63=false;track("session_end");classic();racing=false;auto=false;reset();state('home')}
+function begin(demo=false,race=false){if(level&&!demo&&!race&&!challenge&&!shoot)forget81();run70=Date.now()+'-'+(tokenRun+1);start69=performance.now();trial68=false;bonusRace68=!demo&&level==2&&profile.snow68.intro==2;if(bonusRace68||opening86()&&(level===2||level===10))race=true;tour63=false;tutorial=level==1&&!profile.first&&!demo;tokenRun++;racing=race;growth=cuts=circuits=0;cutLost=false;storm=-37;if(racing){if(challenge=='out')raceField();else startRace()};audio();ac?.resume();auto=demo;plan=[-1,0,1];lap=0;reset();state('play');track('level_start');note(400,.3,990)}
 $('#exit').onclick=home;$('#demo').onclick=()=>begin(true);$('#retry').onclick=()=>begin(false,racing);
 go.onclick=()=>{if(mode=='finish'&&arena65()&&type65=='cup'){set65('cup',false,round65<2);return}if(mode=='home'){if(pending81()){showPage('resume81');return}if(profile.snow68.intro==1||profile.snow68.intro==2&&unlocked()===2)actions.starter68();else startLevel(unlocked());return}if(mode=='pause')state('play');else if(mode=='fail'&&challenge!='loop'&&!cutLost){revive();state('play')}else begin(false,racing)};
 pause.onclick=()=>state('pause');
@@ -1996,7 +2055,7 @@ C.onlostpointercapture=C.onpointerup=C.onpointercancel=e=>{if(drag?.id===e.point
 function burst(n,color){for(let i=0;i<n;i++)snow81(x+rnd()-.5,z,jump+.2,(rnd()-.5)*5,0,rnd()*4,.28+rnd()*.3,color,.012+rnd()*.027)}
 function msg(s){toast=s;ttl=.85}
 
-function rise(){if(super74()){let q=take74()-z;if(q>=0&&q<=11)return 2.5*(1-q/11)**2}for(let o of pads)if(o.l==lane(o.p)&&o.p>=z&&o.p-z<3.6&&abs(x-o.u)<1.62)return .25*(3.6-o.p+z);return 0}
+function rise(){if(super74()){let q=take74()-z;if(q>=0&&q<=11)return 2.5*(1-q/11)**2}for(let o of pads)if(o.l==lane(o.p)&&o.p>=z&&o.p-z<(o.lift86?8.4:3.6)&&abs(x-o.u)<1.62)return .25*((o.lift86?8.4:3.6)-o.p+z);return 0}
 let pads=[];
 function pilot(){if(school83()){
  let p=z+4;
@@ -2231,14 +2290,14 @@ function scatter64(o,frozen){
 }
 function wave64(p,u,c,R){if(waves64.length>=12)waves64.shift();waves64.push({p,u,c,R,a:0})}
 function spread64(p,u,R,delay){
- for(let a of objects){if(a.p>p+R)break;if(a.used||a.t==10||a.t==31||a.t==9||a.t==12||a.p<p-R||a.p<z-2)continue;
+ for(let a of objects){if(a.p>p+R)break;if(smash86()&&(a.l!==lane(a.p)||a.t>=16&&a.t<=20||a.t>=5&&a.t<=7))continue;if(a.used||a.t==10||a.t==31||a.t==9||a.t==12||a.p<p-R||a.p<z-2)continue;
  let dist=Math.hypot(p-a.p,(a.t==4||a.t==14)?0:a.u-u);
  if(dist<=R){let due=timer+delay*dist;if(!a.due){queue64.push(a);a.due=due}else a.due=min(a.due,due)}}
 }
 function smash(o,direct=true){
  if(o.used)return;
  o.used=true;broken++;charge71(direct?4:1);
- let party=party64(),t=o.t,wall=t==14||t==4,frozen=party&&has75(3);
+ let party=party64()||smash86(),t=o.t,wall=t==14||t==4,frozen=party&&has75(3);
  if(direct)impact64(building75(t)?1.18:t==24?1.26:(wall?1:1-.35*min(1,abs(x-o.u)/1.5))*clamp(speed/17,.8,1.1)*(({13:.42,14:1,4:.87,7:.36,23:.47,22:.79,25:.84}[t]||.67)*(party&&(has75(1)||has75(2)||has75(5))?.69:1)),wall?0:clamp(o.u-x,-1,1),t);
  resonate85(o,direct);scatter64(o,frozen);impactScene75(o,direct,frozen);
  if(!party){
@@ -2274,7 +2333,7 @@ function tick64(dt){
  if(b.h<.13){b.h=.13;b.dh=abs(b.dh)*(b.shape=='fruit'?.59:.32);b.dp*=.74;b.du*=.78;b.spin*=.67}
  }
  if(bits64.length){let i=0;for(let b of bits64)if(b.age<1.45&&b.p>z-4)bits64[i++]=b;else if(debrisPool81.length<150)debrisPool81.push(b);bits64.length=i}
- if(!party64())return;
+ if(!party64()&&!smash86())return;
 
  growth+=((has75(5)?1.35:challenge=='giant'?min(1.32,.52+broken*.012):0)-growth)*(1-exp(-6*dt));
  if(has75(1)){boost=.21;speed=min(max(speed,26.5),speed+dt*29)}
@@ -2293,7 +2352,7 @@ function heading67(p,scale){if(super74()&&scale>=74)return angle74(p,courseIndex
  return d*scale*(smooth((q-16)/57)-2*smooth((q-100)/95)+smooth((q-237)/60))
 }
 function prepare67(){
- let amount=super74()?74+courseIndex74:practice71()?[.01,.28,.94,.49,1.13][lesson71]:summit70()?cups70[cup70][3]*cups70[cup70][4]:level>110?expansion80[floor((level-111)/10)][4]+(level%10)*.004:level>100?.81:challenge=='village'?.92:tour66()||party64()||arena65()?.77:level?.605:.54;
+ let amount=super74()?74+courseIndex74:practice71()?[.01,.28,.94,.49,1.13][lesson71]:summit70()?cups70[cup70][3]*cups70[cup70][4]:level>110?expansion80[floor((level-111)/10)][4]+(level%10)*.004:level>100?.81:challenge=='village'?.92:tour66()||party64()||arena65()?.77:level===8?1.03:level===5?.82:level===10?.93:level?.605:.54;
  if(!road67||road67.amount!==amount){
  let path=new Float64Array(2801*4),u=0,p=0;
  for(let i=0;i<=2800;i++){
@@ -2394,10 +2453,10 @@ if(!air&&!shoot&&!auto&&speed>6){
    f.chain84=swap?min(5,f.chain84+1):1;f.prev84=f.side83;f.time84=timer;
    f.walls83++;f.last83=z;f.peak84=max(f.peak84,f.chain84);
    let n=6+min(4,f.chain84-1),lift=smooth((f.top83-1.14)/1.44);
-   f.drop85=lift;f.jet84=.62+.21*lift+.05*(f.chain84-1);f.pressV+=1.2+.44*lift;f.vel84+=1.12;
+   f.drop85=lift;f.jet84=.63+.29*lift+.05*(f.chain84-1);f.pressV+=1.2+.44*lift;f.vel84+=1.12;
    charge71(n);burst(7+n,swap?'#ffdc52':'#96ecff');
    msg((swap?'换壁 ×'+f.chain84:'回落加速')+'  +'+n+' 氮气');
-   boost=max(boost,.62);speed=min(150/3.6,speed+.66+.92*lift);buzz(swap?[10,26,13]:10)
+   boost=max(boost,.62);speed=min(150/3.6,speed+.72+1.18*lift);buzz(swap?[10,26,13]:10)
   }
   f.side83=f.top83=0
  }
@@ -2412,11 +2471,12 @@ strike=clamp((speed*slope(z)-vy)/13,.45,1.38);damper-=strike*(cfg.calm82?.92:2.2
 }
 for(let o of objects){
 let d=o.p-z;if(d>2)break;if(d< -1.2||o.used||o.l!=lane(o.p))continue;
+if(smash86()&&o.t>=21){partyContact(o,d);continue}
 if(tour66()&&o.t>=32){contact66(o,d,prev);continue}if(arena65()&&o.t==31){if(d<=0&&prev<o.p&&abs(x-o.u)<1.45)claim65(o,null);continue}if(party64()){partyContact(o,d);continue}if(o.t==20){if(o.cave74&&side74(o.p)!=-1)continue;if(prev<o.p&&d<=0&&abs(x-o.u)<1.34&&jump<1.85){enterSecret(o);return}continue}
 if(o.t>=16&&o.t<=19){if(prev<o.p&&d<=0){
  o.used=true;
  if(!protection&&!hit&&trapContact(o,timer,x,jump)){
-   cancelChain();hearts--;impact64(1);shiver=.29;hit=1.35;speed=max(8,speed*.48);boost=0;v=-o.side*4.2;buzz([18,22,18]);burst(22,'#fff');msg('撞上'+hazardNames[o.t-16]+'！');if(!hearts){crash('滑圈受损');return}
+   cancelChain();hearts--;if(assist86())protection=1.4+.6*assist86();impact64(1);shiver=.29;hit=1.35;speed=max(8,speed*.48);boost=0;v=-o.side*4.2;buzz([18,22,18]);burst(22,'#fff');msg('撞上'+hazardNames[o.t-16]+'！');if(!hearts){crash('滑圈受损');return}
  }else if(!hit)clearedTraps++
 }continue}
 let diff=abs(x-motion(o,timer));
@@ -2424,13 +2484,14 @@ if([5,6,7].includes(o.t)&&prev<o.p&&d<=0&&!jump&&speed>15&&abs(diff-(o.t==5?2.3:
 if(o.t==12&&prev<o.p&&z>=o.p&&diff<1.48&&!jump){o.used=true;boosts++;boost=1.24;if(!auto&&!shoot)d72.rail=.79;speed=max(speed,min(speed+3.6,25));msg('加速带！');note(322,.33,920)}
 if(o.big74&&prev<o.p&&z>=o.p&&jump<.3){launch74(o);continue}
 if(o.t==9&&prev<o.p&&z>=o.p&&diff<1.62&&jump<.3){
-o.used=true;speed=clamp(speed+1.35,17,z>1460?20.2:23.4);let takeoff=clamp((height(z+13)-height(z))/13,-.43,.26);vy=(tour66()&&[4,9].includes(region80(zone66(z)))?11.9:9.35)+speed*(.07+.72*takeoff+.28*grade);jump=.91;airTime=0;boost=1;leaps++;charge71(4);burst(16,'#ffdc38');note(240,.36,910);launch()}
-if(o.t==10&&abs(d)<.8&&diff<1.08&&abs(jump-(o.air||0))<2.1){o.used=true;count++;charge71(2);if(tour66())stats66[zone66(o.p)].s++;note(700+count%3*125,.18);burst(8,'#ffdc38')}
+o.used=true;speed=clamp(speed+1.35,17,z>1460?20.2:23.4);let takeoff=clamp((height(z+13)-height(z))/13,-.43,.26);vy=(tour66()&&[4,9].includes(region80(zone66(z)))?11.9:9.35)+speed*(.07+.72*takeoff+.28*grade);jump=o.lift86?2.1:.91;if(o.lift86)vy+=3.9;airTime=0;boost=1;leaps++;charge71(4);burst(16,'#ffdc38');note(240,.36,910);launch()}
+if(guided86()&&o.t===10&&d<=0&&prev<o.p&&diff>=1.08+.27*assist86())misses86++;
+if(o.t==10&&abs(d)<.8&&diff<1.08+.27*assist86()&&abs(jump-(o.air||0))<2.1){o.used=true;pickupGold85();charge71(2);if(tour66())stats66[zone66(o.p)].s++;note(700+count%3*125,.18);burst(8,'#ffdc38')}
 if(o.t>=13&&o.t<=15&&abs(d)<.76&&(o.t==14||diff<1.42)&&jump<1.98)smash(o);
 if(o.t==4&&abs(d)<.52&&jump<1.45)splitFence(o);
 if(challenge=='big'&&[5,6,7].includes(o.t)&&abs(d)<1.28&&diff<1.8+growth&&jump<2&&count>=({5:28,6:16,7:8}[o.t])){smash(o);continue}
 if([5,6,7].includes(o.t)&&abs(d)<.91&&diff<(o.t==5?1.93:1.43)&&jump<1.74&&!hit&&protection<=0){
-o.used=true;cancelChain();hearts--;impact64(1);shiver=.29;hit=1.35;buzz([25,32,32]);let graze=clamp(diff/1.65,0,1);speed=max(7,speed*(.31+.33*graze));boost=0;v=(x>motion(o,timer)?1:-1)*(3+graze*4);burst(25,'#fff');note(148,.32,35);msg('碰撞减速');if(!hearts){crash('滑圈受损');return}}
+o.used=true;cancelChain();hearts--;if(assist86())protection=1.4+.6*assist86();impact64(1);shiver=.29;hit=1.35;buzz([25,32,32]);let graze=clamp(diff/1.65,0,1);speed=max(7,speed*(.31+.33*graze));boost=0;v=(x>motion(o,timer)?1:-1)*(3+graze*4);burst(25,'#fff');note(148,.32,35);msg('碰撞减速');if(!hearts){crash('滑圈受损');return}}
 }
 if(gap(z)&&jump<=0){cancelChain();fall=.001;return}
 if(!jump){if(!rise()&&(!trail.length||z-trail.at(-1).p>.12))trail.push({p:z,u:x,slip:clamp(skid*.63+ctl71.slide*.58,-1,1),bed:surface,rank:d72.carving?d72.tier:0});spray(surface)}
@@ -2450,7 +2511,7 @@ function resetScene(){for(let b of chunks.values())gl.deleteBuffer(b);chunks.cle
 const chapters=['雪山农场','冰晶峡谷','云顶温室','松林秘境','圣诞小镇','冰川裂谷','极光雪原','疯狂牧场','雪山之巅','冠军挑战','巅峰弯道'];
 const chEN=['Snow farm','Ice canyon','Sky garden','Pine woods','Snow town','Glacier','Aurora','Wild ranch','Summit','Champions','Summit bends'];
 const names63=[
- '第一道雪痕 追星小径 高空转体 松林穿梭 跃过屋脊 飞驰谷仓 冲破封锁 逆风滑降 无伤挑战 农场奖杯',
+ '第一道雪痕 三人追逐 氮气小径 巨人跳台 弧线漂移 紫环密道 冰雪爆破 蛇形雪岭 彩环工坊 农场冠军',
  '蓝冰入口 霜花回廊 晶簇之上 裂缝急弯 冻河三跳 寒星码头 石英长廊 锯齿谷 玻璃桥 冰峡之冠',
  '花房晨光 蜂蜜河道 藤蔓飞跃 种子工坊 叶尖起舞 风铃花窗 橙园快车 棕榈迷阵 翠谷窄门 云顶花冠',
  '寻鹿小径 银杉大道 越过林梢 林场货站 木桥三连 伐木工坊 山雀幽径 蘑菇屋顶 狐狸足迹 松果勋章',
@@ -2462,8 +2523,80 @@ const names63=[
  '资格赛 星光冲刺 腾空表演 突围之战 连跳大师 破阵赛 冰雪拉力 三岔追逐 完美一局 终极冠军',
  '雪线破晓 松涛回转 追光跳台 双峰急弯 星海连跃 破冰关口 风轮高架 雪夜折返 晨雾山脊 白金巅峰'
 ].flatMap(a=>a.split(' '));
+
+const lessons86=['雪场初滑','三人竞速','氮气冲刺','巨型飞跃','漂移入门','紫环捷径','破坏派对','连续 S 弯','双道具','冠军挑战'];
+const opening86=()=>level>=1&&level<=10&&!eventRun&&!shoot;
+const smash86=()=>opening86()&&(level===7||level===9);
+const guided86=()=>opening86()&&!auto&&cfg.coach86!==false&&!profile.stars[level];
+let misses86=0;
+function assist86(){return guided86()?min(3,(level===1?1:0)+revives+floor(misses86/2)+(hearts===1?1:0)):0}
+function design86(){
+ // Keep first chapter gates, roof jumps, branches and shortcut IDs stable.
+ objects=objects.filter(o=>o.p>=130&&(level>2||![5,6,7,16,17,18,19].includes(o.t)));
+ function add(p,u,t,l=0,extra={}){if(p<end-6)objects.push({p,u,t,l,...extra})}
+ function stars(p,u,n=4){for(let i=0;i<n;i++)add(p+4*i,u,10)}
+ function jumpAt(p,big=false){
+  add(p,0,9,0,{lift86:big});stars(p-14,0,3);
+  for(let j=1;j<=4;j++)add(p+j*(big?7:5),0,10,0,{air:(big?5:3)*sin(j*.63)+.85})
+ }
+ function dual(p,a,b){add(p,0,31,0,{id:a});add(p+10,0,31,0,{id:b})}
+ if(level===1){
+  stars(14,0);stars(38,-1.18);stars(65,1.18);add(84,0,15);jumpAt(110);
+  for(let l of [-1,0,1]){for(let j=0;j<5;j++)add(222+j*6,0,j%2?13:15,l);add(257,0,12,l)}
+  for(let p=490;p<end-12;p+=11)add(p,0,p%2?10:15)
+ }else if(level===2){
+  stars(13,0,5);add(34,0,12);stars(53,-1.7);stars(78,1.7);add(96,0,12);jumpAt(119)
+ }else if(level===3||level===5){
+  for(let p of [28,70,113])jumpAt(p);
+  if(level===3)for(let l of [-1,0,1])add(186,0,12,l);
+  if(level===5)for(let j=0;j<8;j++)add(487+6*j,2.35*sin(j*.66),10)
+ }else if(level===4){
+  stars(12,0);add(30,0,12);jumpAt(57,true);add(105,0,4);add(117,0,15);jumpAt(535,true)
+ }else if(level===6){
+  stars(15,-1);jumpAt(55);stars(96,1.45);
+  let gate=objects.find(o=>o.t===20);if(gate)for(let j=0;j<5;j++)add(gate.p-20+j*4,gate.u*(.48+.12*j),10,gate.l)
+ }else if(smash86()){
+  if(level===9){dual(12,0,9);dual(97,2,10);dual(490,1,5)}
+  for(let i=0;i<9;i++){let p=31+i*7;add(p,0,[15,13,14,24,15,24,13,14,15][i]);add(p,2.5*(i%2?1:-1),10)}
+  add(122,0,30);
+  for(let l of [-1,0,1])for(let i=0;i<5;i++)add(224+6*i,0,i%2?24:15,l);
+  for(let p=512;p<588;p+=12)add(p,0,p%24===8?28:24);
+ }else if(level===8){
+  for(let j=0;j<25;j++)add(11+j*4,2.54*sin(.35*j),10);
+  add(118,0,12)
+ }else{
+  stars(14,0);add(33,0,12);add(46,0,14);jumpAt(71,true);add(122,0,4);jumpAt(542,true)
+ }
+ objects.sort((a,b)=>a.p-b.p)
+}
+function cue86(){
+ if(!guided86())return '';
+ if(end-z<56)return level===1?'冲线领取草莓滑圈':level===10?'最后冲刺 · 争夺冠军':'冲线领取奖励';
+ if(fx75.fever>0)return 'FEVER ×2　'+fx75.fever.toFixed(1)+' s';
+ if(level===9&&pair75())return pair75()[2]+' · 组合生效';
+ if(warpLife>0)return '';
+ if(assist86()>=2&&protection>.45)return '已开启短时碰撞保护';
+ if(jump>.4)return '松开方向，稳稳落地';
+ if(level===1){
+  if(z<34)return opt71.layout==='pad'?'轻按 ◀ ▶ 转向':'左右滑动转向';
+  if(z<76)return '沿星线滑行 · 每颗星值 2 金币';
+  if(z<86)return '对准木箱，直接撞开';
+  if(z<110)return '冲上黄板，自动翻滚';
+  if(z<154)return '走中间，穿过谷仓';
+  if(z<253)return '对准中线，连续冲撞';
+  if(z<285)return '轻点闪电，氮气加速'
+ }
+ if(level===6&&z>96&&z<201){let o=objects.find(a=>a.t===20);return z<160?'选'+names[o.l+1]+'，寻找紫环':lane(o.p)===o.l?(o.u>0?'靠右穿过紫环':'靠左穿过紫环'):'下次试试'+names[o.l+1]}
+ if(level===5&&depth83(z)>.3)return '转向时按住刹车，出弯松开';
+ if(level===8&&depth83(z)>.35)return '冲上雪壁，松手回落';
+ if(z<114)return ['','抢占加速带，超越两位对手',ctl71.blasts?'收星补充氮气':'点闪电，释放氮气','沿中线冲上巨型跳台','按住转向和刹车，松开漂移','紫环可以抄近路','连撞红桶，蓄满狂热','提前转向，沿星线切弯','连续穿过两枚彩环','超越对手，争夺冠军'][level-1];
+ if(depth83(z)>.48&&abs(x)>3.15)return '松开方向，回落加速';
+ return ''
+}
+
+
 const courses=[
- [348,424,485,535,569,645,718,826,908,1035],
+ [615,705,750,817,845,910,1125,1005,1236,1250],
  [381,457,518,568,602,678,751,859,941,1068],
  [414,490,551,601,635,711,784,892,974,1101],
  [427,482,534,605,708,793,880,971,1093,1275],
@@ -2536,7 +2669,7 @@ pages.levels=()=>{
  }).join('')+'<div class="sum">★ '+points()+' <span>/ 600</span></div></div>';
  let hint=['松林栈桥','谷仓冰河','屋顶飞跃'][d.secret+1]+' · '+(d.side>0?'右':'左')+'侧紫环';
  let panel='<div class="passport"><div class="flex"><span class="alt">'+sel+'</span><strong>'+names63[sel-1]+'</strong><span class="metres">'+d.len+' m</span></div>'+
- '<div class="intel"><span>'+hazardNames[d.kind]+'</span><span class="gemhint">'+(profile.finds[sel]?'◆ 已探索':'◇ '+hint)+'</span></div>'+
+ '<div class="intel"><span>'+(sel<=10?lessons86[sel-1]:hazardNames[d.kind])+'</span><span class="gemhint">'+(profile.finds[sel]?'◆ 已探索':'◇ '+hint)+'</span></div>'+
  ['抵达终点',objective(sel),'不复活，'+limitFor(sel)+' 秒内完成'].map((v,i)=>'<div class="goal"><i class="'+(((profile.goals[sel]??(stars==3?7:stars?1:0))&(1<<i))?'taken':'')+'">★</i>'+v+'</div>').join('')+
  (profile.times[sel]?'<div class="pb">最佳 '+profile.times[sel].toFixed(1)+' s</div>':'')+'</div>';
  return ['世界地图',bar+road+panel+'<div class="mapActions">'+btn('tour',I('eye')+' 演示','watch63')+(active?btn('start:'+sel,I('play')+' 开始挑战','gold launch63'):'<div class="locked63">'+I('lock')+' 先完成第 '+(sel-1)+' 关</div>')+'</div>']
@@ -2642,7 +2775,7 @@ const boxes=['松木箱','冰晶箱','金色宝箱','世界宝箱'];
 function money(){return '<span><i class="coin"></i> '+profile.coins+'</span><span class="gem">◆ '+profile.gems+'</span><b>★ '+points()+'</b>'}
 function wallet(){return '<div class="wallet flex">'+money()+'</div>'}
 function payout(){logRun();income67();earn68();
-recentCoins=25+count*2+(party64()?fx75.extra:0)+perfects*4+(racing&&standings()==1?60:0);run78();profile.coins+=recentCoins;profile.runs++;
+recentCoins=25+count*2+(party64()||smash86()?fx75.extra:0)+perfects*4+(racing&&standings()==1?60:0);run78();profile.coins+=recentCoins;profile.runs++;
 let tier=level&&level%10==0?3:level&&marks==3?2:bestChain>=3?1:0;profile.boxes[tier]++;if(level&&marks==3)profile.gems+=2;commit();return tier}
 function purchase(id,cost,gem,key){if(profile[key].includes(id))return true;let unit=gem?'gems':'coins';if(profile[unit]<cost){stamp=gem?'钻石不足，三星通关可以获得钻石。':'金币不足，多收集赛道上的星星。';return false}profile[unit]-=cost;profile[key].push(id);note(590);note(880,.25,880,.1);return true}
 pages.store=()=>['奖励商店',wallet()+(cfg.lab?btn('shop68','本地商店测试','cta'):'')+btn('treasure','打开宝箱　× '+profile.boxes.reduce((a,b)=>a+b,0),'gold cta')+card('<h3>滑行尾迹</h3>'+trails.map(([name,color,cost],i)=>flex('<i class="swatch" style="background:#'+color+'"></i>'+name,btn('buyTrail:'+i,profile.owned.includes(i)?profile.trailId==i?'已使用':'使用':cost+(i==4?' 钻石':' 金币'),profile.trailId==i?'on':''))).join(''))+'<p>收集星星获得金币，完成三星关卡另得 2 钻石。装扮不改变竞速性能。</p>'];
@@ -2843,7 +2976,7 @@ reset();({count,broken,leaps,bestChain,perfects,timer,hearts,boosts}=remember);s
 let report=loadData('ttStats',{rows:[]}),rewarded=false,tutorial=false,completedTip=false,tokenRun=0;
 function track(name,detail=''){
 if(auto||practice71()||!cfg.stats)return;
-report.rows.push({version:'8.5',run:run70,name,detail:String(detail),time:Date.now(),level,meters:floor(z||0),seconds:+(timer||0).toFixed(2),mode:challenge||(racing?'race':level?'level':'free')});
+report.rows.push({version:'8.6',run:run70,name,detail:String(detail),time:Date.now(),level,meters:floor(z||0),seconds:+(timer||0).toFixed(2),mode:challenge||(racing?'race':level?'level':'free')});
 report.rows=report.rows.slice(-800);try{localStorage.ttStats=JSON.stringify(report)}catch{}}
 function downloadData(filename,data){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=u;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}
 const priorSettings=pages.settings;
@@ -2855,7 +2988,7 @@ pages.mock=()=>['奖励流程测试',card('<h3>模拟一次激励完成</h3><p>�
 actions.accept=()=>{if(mode!='finish'||rewarded||!cfg.lab)return;rewarded=true;profile.coins+=recentCoins;commit();track('ad_reward_complete','simulation');closeHub();$('#bonus').hidden=true;$('#rewardBtn').textContent='金币已翻倍 · 查看宝箱'};
 $('#bonus').onclick=()=>{if(mode=='fail'){open68('revive');return}track('ad_reward_start','simulation');showPage('mock')};
 function teaching(){
-if(mode!='play'||auto)return '';if(!opt71.drive&&speed<.3&&z<2)return '按住 ▲ 起步';if(bonusRace68&&z<82)return z<35?'第二关 · 跟紧前车，左右滑动超越':'完成比赛，领取度假村建设补给';if(tutorial&&z>145&&z<191)return '过分岔后，点闪电加速';if(tutorial&&end-z<55)return '冲线领取草莓滑圈';if(level===3&&z<65&&!profile.resort.build.some(Boolean))return '收集星星，完赛后到家园建造小屋';if(!tutorial||z>145)return '';
+if(mode!='play'||auto)return '';if(!opt71.drive&&speed<.3&&z<2)return '按住 ▲ 起步';if(opening86())return cue86();if(bonusRace68&&z<82)return z<35?'第二关 · 跟紧前车，左右滑动超越':'完成比赛，领取度假村建设补给';if(tutorial&&z>145&&z<191)return '过分岔后，点闪电加速';if(tutorial&&end-z<55)return '冲线领取草莓滑圈';if(level===3&&z<65&&!profile.resort.build.some(Boolean))return '收集星星，完赛后到家园建造小屋';if(!tutorial||z>145)return '';
 return z<17?(opt71.layout=='pad'?'轻按左右，先对准黄色跳板':opt71.layout=='stick'?'拨动摇杆，对准黄色跳板':'左右拖动转向，先对准黄色跳板'):z<46?'空中自动翻滚，落地前松手':z<64?'木栏能撞碎，继续向前':z<96?'连续踩跳板，获得连击':z<112?'沿星星路线前进':'即将分岔，选择喜欢的路线'}
 
 function applyScale(){res79(size79())}
@@ -2863,7 +2996,7 @@ const pre60=pages.settings;
 pages.settings=()=>{let a=pre60();a[1]=card('<h3>跟随视角</h3><div class="strip">'+[-.8,0,1].map((n,i)=>btn('lens:'+n,['贴近','标准','开阔'][i],(cfg.distance||0)==n?'on':'')).join('')+'</div>')+card('<h3>画质</h3><div class="strip">'+[0,432,720,900].map((n,i)=>btn('scale:'+n,['自动','流畅','标准','高清'][i],(cfg.quality||0)==n?'on':'')).join('')+'</div>'+flex('Language',btn('lang',lang70[1]+'　›')))+a[1]+card('<h3>本机存档</h3><div class="strip">'+btn('backup','导出进度')+btn('restore','导入进度')+'</div><p>只迁移角色、关卡、钱包和活动进度。导入前请先备份。</p>');return a};
 actions.scale=k=>{cfg.saver81=false;cfg.quality=+k;cfg.cap69=+k===432;sys79.cap=60;lock69=0;applyScale();clear79();commit();showPage('settings',true)};
 actions.lang=()=>{cfg.en=!cfg.en;commit();location.reload()};
-function snapshot(){return {format:'TubeTrek-6',version:'8.5',xp,skin,profile}}
+function snapshot(){return {format:'TubeTrek-6',version:'8.6',xp,skin,profile}}
 
 // V6.6 • continuous route, distance is never reset between destinations.
 const atlas66=[
@@ -3283,7 +3416,7 @@ function analysis70(){
  let first=Math.min(...days);return {groups,runs:seen.size,finished:done.size,activeDays:days.size,days:[1,7,30].map(n=>dayKey()<first+n?'—':days.has(first+n)?'已滑行':'无记录')}
 }
 const prior70=pages.stats;
-pages.stats=()=>{let a=prior70(),s=analysis70();a[1]=card('<h3>本机试玩　·　V8.5</h3><p>开局 '+s.runs+'　完赛 '+s.finished+'　活跃 '+s.activeDays+' 天</p><p>'+s.days.map((d,i)=>'D'+[1,7,30][i]+' '+d).join('　')+'</p><small>按最近 800 条事件里首次开局日计算，只代表本机记录。</small>')+Object.entries(s.groups).map(([k,g])=>card('<h3>'+({level:'主线',summit:'弯道杯',globe:'环球',village:'家园',free:'自由滑行',frost:'雪季'}[k]||k)+'　'+g.finishes+' / '+g.starts+' 局完赛</h3><p>精准 '+g.apex+' 次　失败 '+g.failures+' 次　平均完赛 '+(g.finishes?(g.seconds/g.finishes).toFixed(1)+' s':'—')+'</p>')).join('')+a[1];return a};
+pages.stats=()=>{let a=prior70(),s=analysis70();a[1]=card('<h3>本机试玩　·　V8.6</h3><p>开局 '+s.runs+'　完赛 '+s.finished+'　活跃 '+s.activeDays+' 天</p><p>'+s.days.map((d,i)=>'D'+[1,7,30][i]+' '+d).join('　')+'</p><small>按最近 800 条事件里首次开局日计算，只代表本机记录。</small>')+Object.entries(s.groups).map(([k,g])=>card('<h3>'+({level:'主线',summit:'弯道杯',globe:'环球',village:'家园',free:'自由滑行',frost:'雪季'}[k]||k)+'　'+g.finishes+' / '+g.starts+' 局完赛</h3><p>精准 '+g.apex+' 次　失败 '+g.failures+' 次　平均完赛 '+(g.finishes?(g.seconds/g.finishes).toFixed(1)+' s':'—')+'</p>')).join('')+a[1];return a};
 const settings70=pages.settings;
 pages.settings=()=>{let a=settings70();a[1]='<div class="strip">'+btn('lang','Language')+btn('vault70','存档保险箱')+btn('stats','试玩数据')+'</div><p></p>'+a[1];return a}
 
@@ -3301,7 +3434,7 @@ function debris81(u,p,h,du,dp,dh,r,spin,shape,c,size,age){let q=debrisPool81.pop
 
 function forget81(){try{localStorage.removeItem('ttResume81')}catch{}}
 function keep81(){
- if(!level||auto||shoot||challenge||eventRun||racing||mode!='play'||!save?.p)return;
+ if(!level||auto||shoot||challenge||eventRun||racing&&!opening86()||mode!='play'||!save?.p)return;
  try{localStorage.ttResume81=JSON.stringify({level,at:Date.now(),save,timer,revives,hearts,tank:ctl71.tank})}catch{}
 }
 function pending81(){
@@ -3315,7 +3448,11 @@ pages.resume81=()=>{let r=pending81();return ['上次滑行',r?card('<h3>第 '+r
 actions.restart81=()=>startLevel(pending81()?.level||unlocked());
 actions.continue81=()=>{
  let r=pending81();if(!r){closeHub();return}
- startLevel(r.level);if(racing||r.save.used.length!==objects.length){msg('赛道有更新，已回到起点');return}
+ startLevel(r.level);if(opening86()&&r.save.layout86!==1){
+  r.save.used=objects.map(o=>o.p<=r.save.p);
+  if(racing)for(let a of opponents)a.p=max(0,r.save.p-2+a.i*4)
+ }
+ if(r.save.used.length!==objects.length){msg('赛道有更新，已回到起点');return}
  save=r.save;checkpoint=save.p;timer=r.timer;revive(true,true);revives=r.revives;hearts=clamp(r.hearts,1,3);ctl71.tank=clamp(r.tank,0,100);keep81();msg('已回到检查点')
 };
 
@@ -3919,7 +4056,7 @@ function flare75(p,u,size){
  if(fx75.burst.length<10)fx75.burst.push({p,u,size,age:0})
 }
 function impactScene75(o,direct,ice){
- let f=fx75,t=o.t;if(!party64())return;
+ let f=fx75,t=o.t;if(!party64()&&!smash86())return;
  if(t==24){flare75(o.p,o.u,1.2);f.blasts++;charge71(3);if(!direct&&abs(o.p-z)<7&&cool64<=0)impact64(.54,clamp((o.u-x)*.45,-1,1),24)}
  if(building75(t)){
   f.buildings++;o.broke=timer;charge71(9);
@@ -3933,7 +4070,7 @@ function impactScene75(o,direct,ice){
  if(direct&&speed>19&&combo64>=3&&f.delay<=0){f.delay=.55;charge71(4);boost=max(boost,.3)}
 }
 function tick75(dt){
- let f=fx75;f.flash=max(0,f.flash-dt);if(!party64())return;
+ let f=fx75;f.flash=max(0,f.flash-dt);if(!party64()&&!smash86())return;
  f.fever=max(0,f.fever-dt);
  if(f.fever>0&&ctl71.brake<.08&&speed>6){boost=max(.3,boost);speed+=min(max(0,33-speed),dt*14)}
  f.delay-=dt;f.fade=max(0,f.fade-dt);
@@ -3944,7 +4081,7 @@ function tick75(dt){
  if(f.coins.length)f.coins=f.coins.filter(a=>{a.age+=dt;if(a.age<.43)return true;pickupGold85();score64+=mult85()*(has75(0)?100:50);f.bank++;return false});
  if(f.fever>0||has75(9)||has75(0)){
  let R=f.fever>0?24:has75(0)&&has75(9)?22:has75(0)?10:13;
- for(let o of objects){if(o.p>z+R)break;if(o.used||o.p<=z||o.t!=10)continue;
+ for(let o of objects){if(o.p>z+R)break;if(smash86()&&o.l!==lane(o.p)||o.used||o.p<=z||o.t!=10)continue;
  o.u=dampTo(o.u,x,9,dt);o.pulled=clamp(1-(o.p-z)/R,0,1);
  if(o.p-z<2.3)collect75(o)}
  }
@@ -3973,7 +4110,7 @@ function title75(){
  let text=duo?'<b>'+duo[2]+'</b> '+min(...f.stock.map(a=>a.life)).toFixed(1)+' s':f.stock.map(a=>'<span><i style="background:#'+colors64[a.id]+'"></i>'+powers64[a.id]+' '+a.life.toFixed(1)+'</span>').join('');
  let active=f.fever>0,val=active?f.fever/7:f.meter/100;
  let badge='<span class="heat85'+(active?' fire85':'')+'" style="--heat:'+Math.round(val*100)+'%">'+(active?'FEVER ×2　'+f.fever.toFixed(1)+' s':'FEVER　'+floor(f.meter)+'%')+'</span>';
- return '<span class="duo75">'+badge+(text||(!active?parties64[challenge][0]:'加速吸星'))+'</span>'
+ return '<span class="duo75">'+badge+(text||(!active?(smash86()?lessons86[level-1]:parties64[challenge][0]):'加速吸星'))+'</span>'
 }
 
 const previousSettings75=pages.settings;
@@ -3985,7 +4122,7 @@ const rainbow85=['ff5970','ffb635','ffec71','52f7ac','23dcff','ca84ff'];
 function mult85(){return fx75.fever>0?2:1}
 function pickupGold85(){count++;if(fx75.fever>0)fx75.extra+=2}
 function charge85(t,direct){
- const f=fx75;if(f.fever>0||!party64())return;
+ const f=fx75;if(f.fever>0||!party64()&&!smash86())return;
  f.meter+=(direct?1:.44)*(building75(t)||t===30?27:t===24||t===14?17:11);
  if(f.meter<100)return;
  f.fever=7;f.rounds++;f.meter=0;
@@ -4946,11 +5083,11 @@ function sample69(t){
  since69=t;a.frames.length=0;adapt79(t,fps69,p)
 }
 function stats79(){
- let a=sys79;return {version:'8.5',duration:Math.floor(a.total/1000),firstFrame:ready69||0,changes:a.changes,inputP95:pct79(a.latency,.95),samples:a.samples,errors:a.events}
+ let a=sys79;return {version:'8.6',duration:Math.floor(a.total/1000),firstFrame:ready69||0,changes:a.changes,inputP95:pct79(a.latency,.95),samples:a.samples,errors:a.events}
 }
 pages.device79=()=>{
  let r=stats79(),s=r.samples.at(-1);
- return ['设备测试',hero77('DEVICE LAB   /   V8.5',s?s.fps+' FPS · '+s.w+'p':'等待滑行采样','本次累计 '+r.duration+' 秒 · 自动调整 '+r.changes+' 次')+
+ return ['设备测试',hero77('DEVICE LAB   /   V8.6',s?s.fps+' FPS · '+s.w+'p':'等待滑行采样','本次累计 '+r.duration+' 秒 · 自动调整 '+r.changes+' 次')+
  card('<h3>画质与帧率</h3><div class="strip">'+[0,432,720,900].map((i,j)=>btn('preset79:'+i,['自适应','省电','均衡','精细'][j],(cfg.quality||0)===i?'on':'')).join('')+'<p>省电锁定 30 帧，均衡和精细以 60 帧为目标。自适应根据帧时间调节分辨率和阴影。</p>'+flex('长时间滑行',btn('saver81',cfg.saver81?'省电中 · 30 FPS':'开启续航模式',cfg.saver81?'on':''))+'<p>续航模式限制至 30 帧，减少远景和阴影开销。网页根据帧耗时调节，不读取手机温度。</p>'+flex('滑行数据',btn('meter79',cfg.perf69?'已显示':'已隐藏')))+
  card('<h3>本机记录</h3>'+[['画面尺寸',C.width+' × '+C.height],['系统省电保护',limit80()?'已限至 30 帧':host79?'未触发':'浏览器自适应'],['最近一秒帧时间 P95',s?s.p95+' ms':'—'],['输入至提交 P95',sys79.latency.length?r.inputP95+' ms':'—'],['开局首帧',r.firstFrame?r.firstFrame+' ms':'—'],['异常记录',r.errors.length]].map(([l,v])=>flex(l,'<b>'+v+'</b>')).join('')+'<p>只在滑行时计时。输入数据截至绘制提交，不包含屏幕显示延迟。无 UI 演示隐藏数据条。</p>')+
  btn('log79','导出测试记录','cta')+btn('clean79','清空本机测试记录','cta')+btn('settings','返回设置','cta')]
@@ -4961,7 +5098,7 @@ actions.meter79=()=>{cfg.perf69=!cfg.perf69;commit();showPage('device79',true)};
 actions.log79=()=>downloadData('TubeTrek_Device81.json',stats79());
 actions.clean79=()=>{clear79();sys79.samples=[];sys79.latency=[];sys79.total=sys79.changes=ready69=0;sys79.events=[];try{localStorage.ttFault79='[]'}catch{}showPage('device79')};
 const baseSettings79=pages.settings;
-pages.settings=()=>{let a=baseSettings79();a[1]=btn('release80','雪场快报　·　V8.5　›','cta')+btn('data80','隐私与数据管理　›','cta')+btn('device79','手机画质与设备测试　›','on cta')+card(flex('舒适镜头',btn('toggle:calm82',cfg.calm82?'已开启':'开启',cfg.calm82?'on':''))+'<p>减少侧倾、冲击震动与视角拉伸，保持滑行速度。</p>')+a[1];return a};
+pages.settings=()=>{let a=baseSettings79();a[1]=btn('release80','雪场快报　·　V8.6　›','cta')+btn('data80','隐私与数据管理　›','cta')+btn('device79','手机画质与设备测试　›','on cta')+card(flex('舒适镜头',btn('toggle:calm82',cfg.calm82?'已开启':'开启',cfg.calm82?'on':''))+'<p>减少侧倾、冲击震动与视角拉伸，保持滑行速度。</p>')+a[1];return a};
 function pointer79(e){
  if(input69)return;
  const n=clock79();input69=Number.isFinite(e.timeStamp)&&e.timeStamp>0&&e.timeStamp<=n&&n-e.timeStamp<900?e.timeStamp:n
@@ -5013,8 +5150,8 @@ actions.news80=async()=>{
 };
 pages.release80=()=>{
  const i=feature80(),[name,h,c]=cards80[i];
- return ['雪场快报', '<div class="feature80" style="--glint:#'+c+'"><small>TUBE TREK　/　8.5　　今日路线</small><h3>'+name+'</h3><p>'+h+'</p><div class="strip">'+btn('go66:'+(11+i),'出发　▶','gold')+btn('go66:'+(11+i)+':demo','无 UI 演示')+'</div></div>'+
- card('<h3>极致解压 · 8.5</h3><p>开阔雪坡之间穿插短雪槽。沿星线冲坡，松手回落。进入破坏派对，连续撞击可触发 7 秒狂热，自动吸星、加速并获得双倍破坏分。</p>'+btn('party','进入超级冲撞','cta')+''+btn('device79','手机画质与续航','cta'))+card('<h3>全新旅程</h3><p>新增 9 个章节、90 关。世界地图中可直接观看锁定关卡的演示。</p><div class="strip">'+btn('chapter:11','第 12 章')+btn('chapter:19','第 20 章')+btn('globe','环球')+'</div>')+
+ return ['雪场快报', '<div class="feature80" style="--glint:#'+c+'"><small>TUBE TREK　/　8.6　　今日路线</small><h3>'+name+'</h3><p>'+h+'</p><div class="strip">'+btn('go66:'+(11+i),'出发　▶','gold')+btn('go66:'+(11+i)+':demo','无 UI 演示')+'</div></div>'+
+ card('<h3>黄金新手体验 · 8.6</h3><p>第一章从转向、收星到巨型跳台、漂移和冠军赛。沿星线滑行，按提示练习，新手辅助可随时关闭。</p>'+btn('chapter:0','前往第一章','cta')+''+btn('device79','手机画质与续航','cta'))+card('<h3>全新旅程</h3><p>新增 9 个章节、90 关。世界地图中可直接观看锁定关卡的演示。</p><div class="strip">'+btn('chapter:11','第 12 章')+btn('chapter:19','第 20 章')+btn('globe','环球')+'</div>')+
  card('<h3>浮动摇杆</h3><p>把右拇指放在圆盘内，以落指点为中心轻推。向下斜拉可漂移。</p>'+btn('controls71','调整操控','cta'))+
  (enabled77()?btn('news80','刷新推荐路线','cta'):'')+btn('data80','数据管理与反馈','cta')];
 };
@@ -5036,7 +5173,7 @@ function startup80(){
 actions.logConsent80=()=>{cfg.log80=!cfg.log80;if(!cfg.log80)try{localStorage.removeItem('ttFault79')}catch{}commit();showPage('data80',true)};
 actions.events80=()=>{cfg.stats=!cfg.stats;commit();showPage('data80',true)};
 actions.clearReports80=()=>{if(!confirm('清除本机事件和性能记录？角色与进度将保留。'))return;report.rows=[];actions.clean79();try{localStorage.removeItem('ttStats')}catch{}showPage('data80')};
-actions.feedback80=()=>downloadData('TubeTrek_Feedback85.json',{version:'8.5',issue:$('#issue80').value,quality:cfg.quality||'auto',controls:opt71.layout,inputP95:pct79(sys79.latency,.95),samples:sys79.samples.slice(-60),errors:sys79.events.map(x=>x.type)});
+actions.feedback80=()=>downloadData('TubeTrek_Feedback86.json',{version:'8.6',issue:$('#issue80').value,quality:cfg.quality||'auto',controls:opt71.layout,inputP95:pct79(sys79.latency,.95),samples:sys79.samples.slice(-60),errors:sys79.events.map(x=>x.type)});
 pages.data80=()=>['隐私与数据',card('<h3>本机与联网</h3><p>进度、设置和备份存于本机。性能报告默认在内存中生成。以下开关仅控制本机记录。分享报告前请检查内容。</p><p>使用配套服务时，账号同步会传送进度与地区，发布成绩会提交赛手编号、用时和轨迹。刷新推荐只读取本站路线配置。没有真实广告或扣费。</p>'+
  flex('试玩事件 · 最多 800 条',btn('events80',cfg.stats?'已开启':'已关闭',cfg.stats?'on':''))+flex('保留最近 15 条异常',btn('logConsent80',cfg.log80?'已开启':'已关闭',cfg.log80?'on':''))+btn('clearReports80','清除本机测试记录','cta'))+
  card('<h3>问题反馈</h3><p>选择问题类型，导出最近一分钟的性能样本和异常类别。文件由你自行分享，不含绑定码或存档。</p><select id="issue80" class="entry77">'+['运行卡顿','画面异常','操控失灵','存档问题','其他'].map(v=>'<option>'+v+'</option>').join('')+'</select>'+btn('feedback80','保存反馈文件','cta'))+
@@ -5045,6 +5182,10 @@ actions.erase77=()=>{if(!auth77.id||busy77||!confirm('永久删除当前云账�
  if(!confirm('删除后绑定码失效且云端数据无法恢复。确认删除？'))return;
  return network77(async()=>{await call77('erase',{id:auth77.id});auth77={};remote77=null;board77=[];keep77();notice77='云端已删除，本机进度保留'})
 };
+
+const oldSettings86=pages.settings;
+pages.settings=()=>{let a=oldSettings86();a[1]=card(flex('新手引导与辅助',btn('coach86',cfg.coach86===false?'已关闭':'已开启',cfg.coach86===false?'':'on'))+'<small>前十关首次挑战时显示操作提示。连续漏星或碰撞后，放宽收集范围，松手时帮助对准跳台。</small>')+a[1];return a};
+actions.coach86=()=>{cfg.coach86=cfg.coach86===false;commit();showPage('settings',true)};
 
 const streaks=program(`out vec2 uv;void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);uv=p;gl_Position=vec4(p,0.,1.);}`,`
 in vec2 uv;out vec4 result;uniform float travel,rush,pop,lean;
@@ -5676,7 +5817,7 @@ gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,C.width,C.height);gl.cle
 gl.enable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.useProgram(main);projection81(main);tint(main);
 gl.bindTexture(gl.TEXTURE_2D,map);
 for(let [k,q] of Object.entries({anchor,eye,front,right,top}))vec(main,k,q);
-flt(main,'snow',snow);flt(main,'time',clock);flt(main,'zoom',view==='look78'?2.06:homeView?1.46:zoomEase-(cfg.calm82||!cfg.motion?0:feel82.surge84*.046)-.13*abs(drift68)-.054*abs(lead68)-(cfg.motion?.073*load68+(perfect69?.055:.036)*kick68+.024*sin(PI*impact70/.59):0)+(cfg.motion?.067*kick64-.028*sin(PI*pulse65)+.024*fx75.heat*sin(tau*fx75.flash/.17):0));
+flt(main,'snow',snow);flt(main,'time',clock);flt(main,'zoom',view==='look78'?2.06:homeView?1.46:zoomEase-(cfg.calm82||!cfg.motion?0:feel82.surge84*(.047+.014*feel82.drop85))-.13*abs(drift68)-.054*abs(lead68)-(cfg.motion?.073*load68+(perfect69?.055:.036)*kick68+.024*sin(PI*impact70/.59):0)+(cfg.motion?.067*kick64-.028*sin(PI*pulse65)+.024*fx75.heat*sin(tau*fx75.flash/.17):0));
 renderMesh(dynamic);for(let [id,b] of chunks)if(skyState.storm<.98||id*20<=z+58)renderMesh(b);
 
 if(cfg.motion)windFX();let show=mode=='play'&&!auto;if(!show&&hudMode69===mode&&hudAuto69===auto)return;if(show&&hudMode69===mode&&timer>=hudAt69&&timer-hudAt69<.033&&hudAuto69===auto)return;
@@ -5687,8 +5828,9 @@ if(cfg.motion)windFX();let show=mode=='play'&&!auto;if(!show&&hudMode69===mode&&
 $('#runGoal').hidden=!(show&&(level||challenge));
 if(show&&challenge)$('#runGoal').innerHTML='<span>'+({snow:'雪崩距离 '+max(0,Math.ceil(z-storm))+' m',big:'滑圈 ×'+(1+growth*.88).toFixed(1),loop:'累计 '+floor(circuits*1500+z)+' 米',out:cuts<5?'淘汰线 '+(cuts+1)*240+' m':'最后冲刺'})[challenge]+'</span>';if(show&&level)$('#runGoal').innerHTML='<span>'+level+'　·　'+objective(level)+'</span>';if(show){$('#info').innerHTML='<span>'+floor(z)+'<small>/ '+end+' m</small></span><b>'+I('star')+count+'</b><i>'+I('heart').repeat(max(0,hearts))+I('heart').replace('ic heart','ic heart lost').repeat(max(0,3-hearts))+'</i>';$('#bar').style.width=z*100/end+'%';$('#msg').innerText=ttl>0&&stuntTime<=0?toast:'';
 if(show&&!tour66())$('#speed').innerHTML=I('speed')+'<b>'+Math.round(speed*3.6)+'</b> km/h<span>'+(bowl(z)>.6?'弧形雪槽':ice(z)?'冰面漂移':local(z)>=0&&local(z)<320?names[lane(z)+1]:areaName[biome(z)])+'</span><span>'+timer.toFixed(1)+' s</span>';
-if(tour66()){if(super74())hud74();else hud66();if(summit70())$('#runGoal').innerHTML='<span>'+cups70[cup70][0]+'　精准 '+clean70+' / '+cups70[cup70][5]+'</span>';if(challenge=='frost')$('#runGoal').innerHTML='<span>'+eventNames68[theme68]+'　❄ '+min(3,stats66[dest66].g)+' / 3</span>';if(challenge=='village')$('#runGoal').innerHTML='<span>'+ski67[route67]+'　·　'+(stats66[dest66].g>=[4,5,8][route67]?'穿门达标 ✓':'穿门 '+stats66[dest66].g+' / '+[4,5,8][route67])+'</span>'}if(arena65())arenaHud65();if(party64())partyHud();let guide=$('#hand68');guide.hidden=!(opt71.layout=='drag'&&tutorial&&show&&z>3&&z<26&&!drag&&!keys.ArrowLeft&&!keys.ArrowRight);let tip=teaching();if(tip){$('#runGoal').hidden=false;$('#runGoal').innerHTML='<span>'+tip+'</span>'}let next=!tour66()&&!arena65()&&!party64()&&forks.find(f=>f<end-10&&f>=z&&f-z<47);
-if(level){
+if(tour66()){if(super74())hud74();else hud66();if(summit70())$('#runGoal').innerHTML='<span>'+cups70[cup70][0]+'　精准 '+clean70+' / '+cups70[cup70][5]+'</span>';if(challenge=='frost')$('#runGoal').innerHTML='<span>'+eventNames68[theme68]+'　❄ '+min(3,stats66[dest66].g)+' / 3</span>';if(challenge=='village')$('#runGoal').innerHTML='<span>'+ski67[route67]+'　·　'+(stats66[dest66].g>=[4,5,8][route67]?'穿门达标 ✓':'穿门 '+stats66[dest66].g+' / '+[4,5,8][route67])+'</span>'}if(arena65())arenaHud65();if(party64())partyHud();let guide=$('#hand68');guide.hidden=!(opt71.layout=='drag'&&tutorial&&show&&z>3&&z<26&&!drag&&!keys.ArrowLeft&&!keys.ArrowRight);let tip=teaching();if(tip){$('#runGoal').hidden=false;$('#runGoal').innerHTML=opening86()?'<span class="coach86"><b>'+lessons86[level-1]+'</b>'+tip+'</span>':'<span>'+tip+'</span>'}
+ if(show&&smash86()&&!tip)$('#runGoal').innerHTML=title75();let next=!tour66()&&!arena65()&&!party64()&&forks.find(f=>f<end-10&&f>=z&&f-z<47);
+if(show&&level){
  let gate=objects.find(o=>o.t==20&&!o.used&&o.p>z&&o.p-z<31&&lane(o.p)==o.l);
  let trap=objects.find(o=>o.t>=16&&o.t<=19&&!o.used&&o.p>z&&o.p-z<30&&lane(o.p)==o.l);
  if(warpLife>0)$('#runGoal').innerHTML='<span>◆ 捷径穿越成功</span>';
